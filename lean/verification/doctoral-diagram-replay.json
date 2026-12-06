@@ -1,0 +1,88 @@
+{
+  "revision": "7e7b2a20262e9586c662c0cad01dd45ab5ffd59e",
+  "source_files": {
+    "data/planets.rda": "2314c067577140f1b043d4c78241fa81290b2357c0ea93ba4335df2c2034561e",
+    "inst/contexts/lives_in_water.cxt": "446b3f4749c23ee51a09a12132bab352b910dcf1858215faffa3e56d06639bd1",
+    "inst/doc/concept_lattice.html": "d62463aa67bf161305478fdf84d9bb84fdc78b4fbfc4016ba1e8ae6713ee19ac"
+  },
+  "input_sha256": "944fcb7841248ca86cc9b61d15f157fa63c4f05f9778e5bfcf4fdba7d8b24738",
+  "lean_table_sha256": "479b277220ce3df9346b5e9863bbcf91d741f6a31361fac9697dd78e9bc41504",
+  "script_sha256": "8a52cf781b9302d5c6f8ff6a4c662dac25dd6da15ea7c1c2af79051c963c4d3e",
+  "registration_sha256": "10293df758b7d394a5ee57863f70c72ea121dc23ce4d6bbb186168fccc9a6500",
+  "contexts": {
+    "planets": {
+      "distinct_signatures": 5,
+      "cells": 63,
+      "complete_one_copy_words": 64,
+      "minimum_positions": 9,
+      "budget_vectors_tested_by_extra_count": [
+        1
+      ],
+      "all_attaining_repeat_multisets_with_one_witness_each": [
+        {
+          "repeated": [],
+          "witness": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars",
+            "Pluto",
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ]
+        }
+      ]
+    },
+    "water": {
+      "distinct_signatures": 8,
+      "cells": 72,
+      "complete_one_copy_words": 0,
+      "minimum_positions": 10,
+      "budget_vectors_tested_by_extra_count": [
+        1,
+        8,
+        36
+      ],
+      "all_attaining_repeat_multisets_with_one_witness_each": [
+        {
+          "repeated": [
+            "frog",
+            "dog"
+          ],
+          "witness": [
+            "frog",
+            "dog",
+            "bean",
+            "corn",
+            "reed",
+            "water weeds",
+            "fish leech",
+            "bream",
+            "frog",
+            "dog"
+          ]
+        },
+        {
+          "repeated": [
+            "water weeds",
+            "reed"
+          ],
+          "witness": [
+            "water weeds",
+            "reed",
+            "fish leech",
+            "bream",
+            "frog",
+            "dog",
+            "bean",
+            "reed",
+            "corn",
+            "water weeds"
+          ]
+        }
+      ]
+    }
+  }
+}

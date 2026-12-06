@@ -1,0 +1,41 @@
+{
+  "challenge_module": "DoctoralChallenge",
+  "solution_module": "DoctoralAssembly",
+  "theorem_names": [
+    "Panini.Project3.ExtensionAssembly.publication",
+    "Panini.Project3.AllMarkers.history",
+    "Panini.Project3.AllMarkers.editorial",
+    "Panini.Project3.AllMarkers.printed",
+    "Panini.Project3.AllMarkers.sourceAddresses",
+    "Panini.Project3.AllMarkers.figureAddresses",
+    "Panini.Project3.AllMarkers.sourceLength",
+    "Panini.Project3.AllMarkers.figureLength",
+    "Panini.Project3.AllMarkers.mixed",
+    "Panini.Project3.AllMarkers.finals",
+    "Panini.Project3.AllMarkers.sourceQuartet",
+    "Panini.Project3.AllMarkers.figureQuartet",
+    "Panini.Project3.DoctoralPanel.sourceOrder",
+    "Panini.Project3.DoctoralPanel.editorialSchedule",
+    "Panini.Project3.DoctoralPanel.printedSchedule",
+    "Panini.Project3.DoctoralPanel.editorialCases",
+    "Panini.Project3.DoctoralPanel.printedCases",
+    "Panini.Project3.DoctoralPanel.editorialLiterary",
+    "Panini.Project3.DoctoralPanel.printedLiterary",
+    "Panini.Project3.DoctoralPanel.editorialIdentification",
+    "Panini.Project3.DoctoralPanel.printedIdentification",
+    "Panini.Project3.DoctoralPanel.features",
+    "Panini.Project3.DoctoralPanel.checked",
+    "Panini.Project3.DoctoralPanel.Counts.patel",
+    "Panini.Project3.DoctoralDiagram.correspondence",
+    "Panini.Project3.DoctoralDiagram.clarification",
+    "Panini.Project3.DoctoralDiagram.registered",
+    "Panini.Project3.DoctoralDiagram.planetBudget",
+    "Panini.Project3.DoctoralAssembly.publication"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

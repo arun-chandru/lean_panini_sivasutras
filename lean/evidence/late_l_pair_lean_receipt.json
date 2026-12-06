@@ -1,0 +1,15 @@
+{
+  "scope": "All 37 addressed keys outside the four late-L keys, paired with each of those four. For each source and figure convention, existence of a lawful complete single-h layout of arbitrary finite length realizing both addressed rows is equivalent to blocked a q = false. The 39 other keys are unconstrained.",
+  "date": "2026-12-06",
+  "status": "Both classification theorems accepted by a local native Lean kernel run with warningAsError enabled.",
+  "compiler": "Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release",
+  "executable_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "source_sha256": "1fc4877870ba94f920f12c0b315f1075017dc1b10b95e919fc77a3cea2dc5423",
+  "historical_readback": {
+    "exit_code": 0,
+    "stdout": [
+      "'Panini.Project3.LateLPair.source' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Panini.Project3.LateLPair.figure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-12-06T10:49:46.066119+00:00",
+  "exit_code": 0,
+  "compiler": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "compiler_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "source_sha256": "c116ecefc712c4765b80245cee4371eb75b988bf8be4beb92389fef0e0dbf4a3",
+  "source": "ArbitraryPrefix.lean",
+  "axiom_readback": [
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.source' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.figure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumLength' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Quot.sound]",
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumLength' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Quot.sound]",
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumEndings' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Quot.sound]",
+    "'Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumEndings' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Quot.sound]"
+  ],
+  "scope": "All completable prefixes through R on each matched profile, exact eligible finite endings, 42+1 at total length 43, and exactly the eligible singletons for each prefix with a length-43 completion."
+}

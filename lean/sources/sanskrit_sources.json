@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "file": "kasika.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm",
+      "sha256": "e78965557a6fad30157832af2533bae6e4219ac6a7b22d00dab834528a9ff353",
+      "pedigree": "A. Sharma, Osmania Sanskrit Academy, Hyderabad 1969–1985. Mari Minamino electronic entry; reference copy."
+    },
+    {
+      "file": "sutras-gretil.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/paninipu.htm",
+      "sha256": "1f758422c1b885278cbf3c4ccfed07750aaaf8310596945ec60ce94842f32f89",
+      "pedigree": "Extracted from the preceding electronic Kāśikā. Same transmission and keyboarding."
+    },
+    {
+      "file": "mahabhasya.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/pmbh_1su.htm",
+      "sha256": "f4c0247e04df55654a763ea38fc31dd8da55a932e06f3fa6d1608a5b76caf217",
+      "pedigree": "Patañjali, Mahābhāṣya. Kielhorn edition revised by Abhyankar. The first chapter and Śivasūtra discussion."
+    },
+    {
+      "file": "mulasrotah.json",
+      "url": "https://raw.githubusercontent.com/sanskrit/ashtadhyayi/5c9491ee9f30ebc263ef405e30194688aa532085/data/sutraBasics.json",
+      "sha256": "70adcbc73070aa8948f04544952f31c60f27386a9075f7119ac4326a25849d44",
+      "pedigree": "Mūlasrotaḥ curated Devanagari sūtra index, Git revision 5c9491ee9f30ebc263ef405e30194688aa532085. A distinct digital source; no independent manuscript genealogy is attributed."
+    },
+    {
+      "file": "haag.pdf",
+      "url": "https://www.austriaca.at/0xc1aa5576_0x002452a8.pdf",
+      "sha256": "b7e7d3eea5459000de71306b37cf32c502a16e74a5d3d16a40bde75ba9dbdd85",
+      "pedigree": "P. Haag, Problems of Textual Transmission in Grammatical Literature, pp.45–61, Table A p.48, discussion pp.49–51. The fourteen rows below derive from this table."
+    }
+  ],
+  "table": [
+    {
+      "line": 1,
+      "sounds": [
+        "a",
+        "i",
+        "u"
+      ],
+      "marker": "Ṇ"
+    },
+    {
+      "line": 2,
+      "sounds": [
+        "ṛ",
+        "ḷ"
+      ],
+      "marker": "K"
+    },
+    {
+      "line": 3,
+      "sounds": [
+        "e",
+        "o"
+      ],
+      "marker": "Ṅ"
+    },
+    {
+      "line": 4,
+      "sounds": [
+        "ai",
+        "au"
+      ],
+      "marker": "C"
+    },
+    {
+      "line": 5,
+      "sounds": [
+        "ha",
+        "ya",
+        "va",
+        "ra"
+      ],
+      "marker": "Ṭ"
+    },
+    {
+      "line": 6,
+      "sounds": [
+        "la"
+      ],
+      "marker": "Ṇ"
+    },
+    {
+      "line": 7,
+      "sounds": [
+        "ña",
+        "ma",
+        "ṅa",
+        "ṇa",
+        "na"
+      ],
+      "marker": "M"
+    },
+    {
+      "line": 8,
+      "sounds": [
+        "jha",
+        "bha"
+      ],
+      "marker": "Ñ"
+    },
+    {
+      "line": 9,
+      "sounds": [
+        "gha",
+        "ḍha",
+        "dha"
+      ],
+      "marker": "Ṣ"
+    },
+    {
+      "line": 10,
+      "sounds": [
+        "ja",
+        "ba",
+        "ga",
+        "ḍa",
+        "da"
+      ],
+      "marker": "Ś"
+    },
+    {
+      "line": 11,
+      "sounds": [
+        "kha",
+        "pha",
+        "cha",
+        "ṭha",
+        "tha",
+        "ca",
+        "ṭa",
+        "ta"
+      ],
+      "marker": "V"
+    },
+    {
+      "line": 12,
+      "sounds": [
+        "ka",
+        "pa"
+      ],
+      "marker": "Y"
+    },
+    {
+      "line": 13,
+      "sounds": [
+        "śa",
+        "ṣa",
+        "sa"
+      ],
+      "marker": "R"
+    },
+    {
+      "line": 14,
+      "sounds": [
+        "ha"
+      ],
+      "marker": "L"
+    }
+  ],
+  "through_date": "2026-12-06",
+  "scope": "Regular 41 readings given by the marker-by-marker Kāśikā introduction. Factual incidence uses Haag Table A sound labels before savarṇa extension.",
+  "other_evidence": [
+    {
+      "id": "MBh5",
+      "file": "mahabhasya.htm",
+      "lines": "1244-1271",
+      "description": "Śivasūtra 5.1, Kielhorn I.27.2–20. Two positions for h; early and late examples.",
+      "sha256": "ce74a2eb06fdfd7389ce8bf675918478fbfa91b696b3ced4bcf3a7d473d2a673"
+    },
+    {
+      "id": "K6",
+      "file": "kasika.htm",
+      "lines": "209-220",
+      "description": "Opening row 6. Explicit later Ṇ for iṆ and exceptional broad aṆ; auxiliary a/nasality alternative.",
+      "sha256": "4109b0a1f3cbf7ec440a35fd266cdc7e028b704aab9f1fc438391c5c95090276"
+    },
+    {
+      "id": "K7",
+      "file": "kasika.htm",
+      "lines": "222-229",
+      "description": "Opening row 7. Ordinary nasals and final M explained separately.",
+      "sha256": "27fd60526752a79ba3b56926fd14a4a2c7f5c24db6c783c5bfc65e44a8caf010"
+    },
+    {
+      "id": "K14",
+      "file": "kasika.htm",
+      "lines": "270-290",
+      "description": "Opening row 14. References for the L endpoint, relational h examples, and closing mnemonic.",
+      "sha256": "cb026287aa7533549142b143da176b01e7a233acb1810ecb36d0d30ae9992771"
+    }
+  ]
+}

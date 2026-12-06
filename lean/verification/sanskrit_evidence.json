@@ -1,0 +1,1023 @@
+{
+  "edition_date": "2026-12-06",
+  "verification_command": "python verification/verify_sanskrit.py --tex PATH_TO_STANDALONE_TEX (optionally add --source-dir DIR or --fetch DIR, and --check-verses)",
+  "public_sources": {
+    "kasika.htm": {
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm",
+      "sha256": "e78965557a6fad30157832af2533bae6e4219ac6a7b22d00dab834528a9ff353",
+      "edition": "A. Sharma, Osmania Sanskrit Academy, Hyderabad 1969–1985. Mari Minamino electronic entry; reference copy."
+    },
+    "sutras-gretil.htm": {
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/paninipu.htm",
+      "sha256": "1f758422c1b885278cbf3c4ccfed07750aaaf8310596945ec60ce94842f32f89",
+      "edition": "Extracted from the preceding electronic Kāśikā. Same transmission and keyboarding."
+    },
+    "mahabhasya.htm": {
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/pmbh_1su.htm",
+      "sha256": "f4c0247e04df55654a763ea38fc31dd8da55a932e06f3fa6d1608a5b76caf217",
+      "edition": "Patañjali, Mahābhāṣya. Kielhorn edition revised by Abhyankar. The first chapter and Śivasūtra discussion."
+    },
+    "mulasrotah.json": {
+      "url": "https://raw.githubusercontent.com/sanskrit/ashtadhyayi/5c9491ee9f30ebc263ef405e30194688aa532085/data/sutraBasics.json",
+      "sha256": "70adcbc73070aa8948f04544952f31c60f27386a9075f7119ac4326a25849d44",
+      "edition": "Mūlasrotaḥ curated Devanagari sūtra index, Git revision 5c9491ee9f30ebc263ef405e30194688aa532085. A distinct digital source; no independent manuscript genealogy is attributed."
+    },
+    "haag.pdf": {
+      "url": "https://www.austriaca.at/0xc1aa5576_0x002452a8.pdf",
+      "sha256": "b7e7d3eea5459000de71306b37cf32c502a16e74a5d3d16a40bde75ba9dbdd85",
+      "edition": "P. Haag, Problems of Textual Transmission in Grammatical Literature, pp.45–61, Table A p.48, discussion pp.49–51. The fourteen rows below derive from this table."
+    },
+    "patel2018.pdf": {
+      "url": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Student_Thesis/Preeti_PhD.pdf",
+      "sha256": "c3dc6b5adbea99860a3a7fad1b963b9074a977315aeb002d47741c8e18d6bc99",
+      "edition": "Patel Preeti Khimji, E-Teaching Capsule for Śrīmad-Bhagavad-Gītā, University of Hyderabad PhD dissertation (2018)."
+    }
+  },
+  "count": {
+    "registered_rules": 65,
+    "concordance_readings": 41,
+    "unique_concordance_rules": 37,
+    "equal_base_devanagari": 65,
+    "roman_secondary_lines_differ_after_simple_normalization": 15
+  },
+  "comparison": "Each printed Devanagari string equals sutraDetails[id].सूत्रम् in the named Mūlasrotaḥ revision. The IAST line transliterates that same index. The secondary readings below derive from the Osmania Kāśikā in GRETIL. The simple comparison discards punctuation except avagraha and letter boundaries (including hyphens); differences record the actual digital spellings, not independent manuscript variants. All line counts refer to the official public HTML before rendering, one-based. The separate GRETIL extraction comes from that same electronic Kāśikā.",
+  "source_locators": {
+    "Kātyāyana and the bhāṣya": {
+      "source": "mahabhasya.htm",
+      "print": "Kielhorn I.27.2–20",
+      "unit": "Śs_5.1",
+      "vārttika_units": [
+        5,
+        9,
+        13
+      ],
+      "synopsis": 13,
+      "exposition": "14–28",
+      "vaL_and_iṭ": "21–24",
+      "parallel_commentary": "kasika.htm, JKv_7,2.35 and JKv_7,2.76"
+    },
+    "Haag manuscript comparison": {
+      "source": "haag.pdf",
+      "print": "Tables D–F, pp. 54–56. Edited text pp. 56–57. Sigla p. 58.",
+      "pdf_pages_1_based": "10–14",
+      "C3": "Benares Hindu University MS C 921; Śāradā on paper. Common middle allusion and example, no closing clause.",
+      "C4": "Pune, Bhandarkar Oriental Research Institute MS 283/1875–76; Śāradā on birchbark. Common middle allusion and example plus haśi cety utvaṃ yathā syāt.",
+      "closing_gloss": {
+        "omitted": 40,
+        "present_in_any_form": 31,
+        "explicit_utva_wording": 27,
+        "all_witnesses": 71
+      },
+      "derivation": "Haag pp. 50–51 (PDF pp. 6–7); JKv_6,1.113, JKv_6,1.114, JKv_8,2.66 and JKv_6,1.87."
+    },
+    "Patel selected groups": {
+      "source": "patel2018.pdf",
+      "print": "pp. 135–136, Pūrvarūpa-sandhi and Table 7.6. Table 7.7 at p. 137 is a separate observation stage.",
+      "pdf_pages_1_based": [
+        158,
+        159,
+        160
+      ],
+      "data": {
+        "e+a_blocked": 55,
+        "au+a": 6,
+        "au+i": 1,
+        "au+u": 1
+      },
+      "adopted_condition": "Kāśikā to A.6.1.109 specifies short a; Patel p. 135 says aT in the English description, p. 136 reports short a for all 55 observations.",
+      "scope": "The four rows below exhaust the examples given individual verse locators under those two headings. Their source readings verify those four only. The two full groups are published aggregates."
+    },
+    "budh derivation": {
+      "sources": [
+        "kasika.htm"
+      ],
+      "locators": [
+        "JKv_8,2.37 (budha - bhotsyante; sdhvoḥ iti kim? boddhā)",
+        "JKv_8,2.32 (root restriction)",
+        "JKv_8,1.16 and JKv_8,2.29 (word-end alternative)",
+        "JKv_8,4.55 (dental before s)"
+      ],
+      "parallel": "https://www.sanskritlibrary.org/grammatical/data/A.8.2.37.html, Kātantra K.3.6.100",
+      "scope": "Initial, pre-sibilant dental, supplied grade and future frame are differentiated in Chapter 7."
+    },
+    "vowel overlap and precedence": {
+      "source": "kasika.htm",
+      "locators": [
+        "JKv_6,1.72, JKv_6,1.77 and JKv_6,1.78 (continuity and following vowel)",
+        "JKv_6,1.79 (y-initial suffix)",
+        "JKv_6,1.84, JKv_6,1.109 and JKv_6,1.110 (one substitute, word end and specified case affixes)",
+        "JKv_6,1.115 (Ṛgvedic pāda)",
+        "JKv_6,1.122–124 (go, Sphoṭāyana, Indra)",
+        "JKv_1,1.11 and JKv_6,1.125 (pragṛhya, pluta)",
+        "JKv_8,3.19 (Śākalya on deletable glide)",
+        "JKv_8,2.1 (later operations invisible earlier); JKv_6,1.113 on its express reference to ru"
+      ],
+      "consequence": "A separate y-initial suffix or the lexical item go can change results in a broader grammar; the conditions do not apply to the four listed verse junctures."
+    }
+  },
+  "gita_verses": [
+    {
+      "verse": "16.6",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c16u.htm",
+      "verse_surface": "loke 'smin",
+      "segmentation": "loke + asmin",
+      "judgement": "Word-final e precedes short a; the exceptional single vowel leaves all assignments possible."
+    },
+    {
+      "verse": "13.19",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c13u.htm",
+      "verse_surface": "ubhāv api",
+      "segmentation": "ubhau + api",
+      "judgement": "au to āv before a. IIT Kanpur labels the verse 13.20."
+    },
+    {
+      "verse": "15.16",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c15u.htm",
+      "verse_surface": "dvāv imau",
+      "segmentation": "dvau + imau",
+      "judgement": "au to āv before i."
+    },
+    {
+      "verse": "5.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c05u.htm",
+      "verse_surface": "niḥśreyasa-karāv ubhau",
+      "segmentation": "niḥśreyasa-karau + ubhau",
+      "judgement": "au to āv before u. Madhusūdana at this verse also supplies niḥśreyasa-karau."
+    }
+  ],
+  "rules": [
+    {
+      "id": "1.1.1",
+      "devanagari": "वृद्धिरादैच्",
+      "iast_printed": "vṛddhirādaic",
+      "base_utf8_sha256": "cd3501399c74cd0768ea13e0a7981d4284d3f520dc53e1dc6f2913c75c0f9110",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 298,
+      "osmania_line_excerpt": "vṛddhir ād-aic",
+      "osmania_extracted_sutrapatha_line": 111,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        15
+      ]
+    },
+    {
+      "id": "1.1.3",
+      "devanagari": "इको गुणवृद्धी",
+      "iast_printed": "iko guṇavṛddhī",
+      "base_utf8_sha256": "69514c3f93086a8dc55f94d8c862bbf9152f911efb107047a8568d8af3f34f6b",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 335,
+      "osmania_line_excerpt": "iko guṇa-vṛddhī",
+      "osmania_extracted_sutrapatha_line": 113,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        9
+      ]
+    },
+    {
+      "id": "1.1.7",
+      "devanagari": "हलोऽनन्तराः संयोगः",
+      "iast_printed": "halo’nantarāḥ saṃyogaḥ",
+      "base_utf8_sha256": "381229d86e573d59e73a59a51835e01829fbe6672c7c1555adb2a806b8e65ebc",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 447,
+      "osmania_line_excerpt": "halo 'nantarāḥ saṃyogaḥ",
+      "osmania_extracted_sutrapatha_line": 117,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        40
+      ]
+    },
+    {
+      "id": "1.1.11",
+      "devanagari": "ईदूदेद्द्विवचनं प्रगृह्यम्",
+      "iast_printed": "īdūdeddvivacanaṃ pragṛhyam",
+      "base_utf8_sha256": "a6a2474cba983b69d3e58777e36276072c0a66fece0af92e93a24f18765121bf",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 539,
+      "osmania_line_excerpt": "īd-ūd-ed-dvivacanaṃ pragṛhyam",
+      "osmania_extracted_sutrapatha_line": 121,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "1.1.50",
+      "devanagari": "स्थानेऽन्तरतमः",
+      "iast_printed": "sthāne’ntaratamaḥ",
+      "base_utf8_sha256": "aca86cdcfd38e028059ed9e1227c46f85471c2f89fbcac97f21a735bc2ff041d",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1355,
+      "osmania_line_excerpt": "sthāne 'ntaratamaḥ",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "1.1.51",
+      "devanagari": "उरँण् रपरः",
+      "iast_printed": "uram̐ṇ raparaḥ",
+      "base_utf8_sha256": "160003e66813b1a55749465754c24f2d0bc72c0c29cea7a47abd8e3a4dd2d78a",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1381,
+      "osmania_line_excerpt": "uraṇ raparaḥ",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        4
+      ],
+      "comparison_note": "The base marks vowel nasalisation, transcribed m̐; the roman electronic line omits that sign."
+    },
+    {
+      "id": "1.1.57",
+      "devanagari": "अचः परस्मिन् पूर्वविधौ",
+      "iast_printed": "acaḥ parasmin pūrvavidhau",
+      "base_utf8_sha256": "6d9006af29a52dacba27c9f778d4bf5f293a50559aa6de3df02bc1a5672cdb9c",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1472,
+      "osmania_line_excerpt": "acaḥ parasmin pūrva-vidhau",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        2
+      ]
+    },
+    {
+      "id": "1.1.65",
+      "devanagari": "अलोऽन्त्यात् पूर्व उपधा",
+      "iast_printed": "alo’ntyāt pūrva upadhā",
+      "base_utf8_sha256": "2a2e71ef31cdcd4e825d1a58c94b2fec16e41890abc069468dc20187e0c7fc4e",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1666,
+      "osmania_line_excerpt": "alo 'ntyāt pūrva upadhā",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        7
+      ]
+    },
+    {
+      "id": "1.1.66",
+      "devanagari": "तस्मिन्निति निर्दिष्टे पूर्वस्य",
+      "iast_printed": "tasminniti nirdiṣṭe pūrvasya",
+      "base_utf8_sha256": "4271598d2f265f7359cd25c5b2be956504f11937b185b214e3b2a57ad543bd50",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1675,
+      "osmania_line_excerpt": "tasminn iti nirdiṣṭe pūrvasya",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "1.1.69",
+      "devanagari": "अणुदित् सवर्णस्य चाप्रत्ययः",
+      "iast_printed": "aṇudit savarṇasya cāpratyayaḥ",
+      "base_utf8_sha256": "ae2fc54db147d647e8cc453d9166268d54df543572125cf4b5e13a3f630f6691",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1733,
+      "osmania_line_excerpt": "aṇudit savarṇasya ca-apratyayaḥ",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        5
+      ],
+      "comparison_note": "The commentary separates ca-apratyayaḥ; the base writes sandhi cāpratyayaḥ."
+    },
+    {
+      "id": "1.1.71",
+      "devanagari": "आदिरन्त्येन सहेता",
+      "iast_printed": "ādirantyena sahetā",
+      "base_utf8_sha256": "d3888a046d0e959ff2c98debd59a87fae9651e329cb7297eba1335f555759cd6",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 1758,
+      "osmania_line_excerpt": "ādir antyena saha-itā",
+      "osmania_extracted_sutrapatha_line": null,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The electronic line separates saha-itā; the base has sahetā. The book identifies both components."
+    },
+    {
+      "id": "1.2.26",
+      "devanagari": "रलो व्युपधाद्धलादेः संश्च",
+      "iast_printed": "ralo vyupadhāddhalādeḥ saṃśca",
+      "base_utf8_sha256": "929a9d00abcef78ac05bc72afdf8b98ecd5f66c6193865d2ebcbb610bdf9321a",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 2352,
+      "osmania_line_excerpt": "ralo v-y-upadhad-dhal-ādeḥ saṃś ca",
+      "osmania_extracted_sutrapatha_line": 182,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        35
+      ],
+      "comparison_note": "The Osmania transcription segments the compound and writes upadhad- with short a; the base gives upadhād- with long ā."
+    },
+    {
+      "id": "1.3.10",
+      "devanagari": "यथासंख्यमनुदेशः समानाम्",
+      "iast_printed": "yathāsaṃkhyamanudeśaḥ samānām",
+      "base_utf8_sha256": "aa64fd9827de7bc14ffe7734c3f198cd54017a0c89b56aeb5b37af4f1baa8259",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 3604,
+      "osmania_line_excerpt": "yathā-saṅkhyam anudeśaḥ samānām",
+      "osmania_extracted_sutrapatha_line": 240,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "Before kh, the base writes anusvāra while the roman transcription writes the homorganic ṅ."
+    },
+    {
+      "id": "2.4.45",
+      "devanagari": "इणो गा लुङि",
+      "iast_printed": "iṇo gā luṅi",
+      "base_utf8_sha256": "4e3c0cd1c7f870793b71316b40e9a78ea9404e4b61c13b10bef54ebab27fdb94",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 12832,
+      "osmania_line_excerpt": "iṇo gā luṅi",
+      "osmania_extracted_sutrapatha_line": 667,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "3.1.45",
+      "devanagari": "शल इगुपधादनिटः क्सः",
+      "iast_printed": "śala igupadhādaniṭaḥ ksaḥ",
+      "base_utf8_sha256": "0878c1dd5005c55c6611152e8433843bfa981ce6a3b8499349217923b79c1511",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 14726,
+      "osmania_line_excerpt": "śala ig-upadhād aniṭaḥ kṣaḥ",
+      "osmania_extracted_sutrapatha_line": 754,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        39
+      ],
+      "comparison_note": "The base names ksa. The Osmania digital heading has kṣaḥ. The marked bhāṣya example at Śs 5.1, unit 20 reads ksaḥ. The base fixes the printed register."
+    },
+    {
+      "id": "4.1.6",
+      "devanagari": "उगितश्च",
+      "iast_printed": "ugitaśca",
+      "base_utf8_sha256": "51b053ce14876e40bb5c8e13c7cb14d240c5d47fd84364f52003983c8b382c10",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 26015,
+      "osmania_line_excerpt": "ugitaś ca",
+      "osmania_extracted_sutrapatha_line": 1351,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        12
+      ]
+    },
+    {
+      "id": "6.1.64",
+      "devanagari": "धात्वादेः षः सः",
+      "iast_printed": "dhātvādeḥ ṣaḥ saḥ",
+      "base_utf8_sha256": "ee8e530f108b16a9db9662c4074c9e8c91ff47cb7e453ff5fdaf7e6e8129311d",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52576,
+      "osmania_line_excerpt": "dhātvādeḥ ṣaḥ saḥ",
+      "osmania_extracted_sutrapatha_line": 2609,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.66",
+      "devanagari": "लोपो व्योर्वलि",
+      "iast_printed": "lopo vyorvali",
+      "base_utf8_sha256": "cfb8c27cd4746c1a27d363fd2eaafaf64128ef0f51efc3001d015d3cf5ad0a9e",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52626,
+      "osmania_line_excerpt": "lopo vyor vali",
+      "osmania_extracted_sutrapatha_line": 2611,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        36
+      ]
+    },
+    {
+      "id": "6.1.72",
+      "devanagari": "संहितायाम्",
+      "iast_printed": "saṃhitāyām",
+      "base_utf8_sha256": "792e1d6d837353501313de99b893e15107095495aee8dbedea84315e1394fbde",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52793,
+      "osmania_line_excerpt": "saṃhitāyām",
+      "osmania_extracted_sutrapatha_line": 2617,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.77",
+      "devanagari": "इको यणचि",
+      "iast_printed": "iko yaṇaci",
+      "base_utf8_sha256": "2c7b340e7e7a7cd284858a553c03461c33c4f47ec3cc98880773736b5e9e3a32",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52882,
+      "osmania_line_excerpt": "iko yaṇaci",
+      "osmania_extracted_sutrapatha_line": 2622,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        31
+      ]
+    },
+    {
+      "id": "6.1.78",
+      "devanagari": "एचोऽयवायावः",
+      "iast_printed": "eco’yavāyāvaḥ",
+      "base_utf8_sha256": "986e45571e113ce58c27fb79d2e69c9b05ec82d539a3365be092fe055da7a736",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52901,
+      "osmania_line_excerpt": "eco 'y-av-āy-āvaḥ",
+      "osmania_extracted_sutrapatha_line": 2623,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        14
+      ]
+    },
+    {
+      "id": "6.1.79",
+      "devanagari": "वान्तो यि प्रत्यये",
+      "iast_printed": "vānto yi pratyaye",
+      "base_utf8_sha256": "4bf0f1dbabb2831b3438a630ecfa1b2f6ae33637165cde3c90983dbe84cadbc2",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 52918,
+      "osmania_line_excerpt": "vānto yi pratyaye",
+      "osmania_extracted_sutrapatha_line": 2624,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.84",
+      "devanagari": "एकः पूर्वपरयोः",
+      "iast_printed": "ekaḥ pūrvaparayoḥ",
+      "base_utf8_sha256": "dfe356c33ba0c0668179ce58a64d958dd2fe7c03e4163ad0065ddc2629eec52c",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53028,
+      "osmania_line_excerpt": "ekaḥ pūrvaparayoḥ",
+      "osmania_extracted_sutrapatha_line": 2629,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.87",
+      "devanagari": "आद्गुणः",
+      "iast_printed": "ādguṇaḥ",
+      "base_utf8_sha256": "ef4be994042c5b2ac0b0f29124ccfaa8aa717d35e65fdbd769b50557c5d844d4",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53090,
+      "osmania_line_excerpt": "ādguṇaḥ",
+      "osmania_extracted_sutrapatha_line": 2632,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.94",
+      "devanagari": "एङि पररूपम्",
+      "iast_printed": "eṅi pararūpam",
+      "base_utf8_sha256": "4cbda669ecfa845f6e90ad8578ee958683559c3052bee51f1c0a9edb768ef4c6",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53271,
+      "osmania_line_excerpt": "eṅi pararūpam",
+      "osmania_extracted_sutrapatha_line": 2639,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        13
+      ]
+    },
+    {
+      "id": "6.1.101",
+      "devanagari": "अकः सवर्णे दीर्घः",
+      "iast_printed": "akaḥ savarṇe dīrghaḥ",
+      "base_utf8_sha256": "553c5d095f4ac7bca1b60574d717e9af8d7ba044a706afb35ae0e0e0bc092ffe",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53421,
+      "osmania_line_excerpt": "akaḥ savarṇe dīrghaḥ",
+      "osmania_extracted_sutrapatha_line": 2646,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        1
+      ]
+    },
+    {
+      "id": "6.1.109",
+      "devanagari": "एङः पदान्तादति",
+      "iast_printed": "eṅaḥ padāntādati",
+      "base_utf8_sha256": "391673453a56f47d59511220e01fc3c9c39775ee9ffcdc313e23763c8c32cf79",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53596,
+      "osmania_line_excerpt": "eṅaḥ padāntād ati",
+      "osmania_extracted_sutrapatha_line": 2654,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.110",
+      "devanagari": "ङसिङसोश्च",
+      "iast_printed": "ṅasiṅasośca",
+      "base_utf8_sha256": "0ba99906077b31eaff364c3dd215f7b435f489f1ab8593c88f04bf63a8f303f2",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53620,
+      "osmania_line_excerpt": "ṅasiṅasoś ca",
+      "osmania_extracted_sutrapatha_line": 2655,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.113",
+      "devanagari": "अतो रोरप्लुतादप्लुते",
+      "iast_printed": "ato roraplutādaplute",
+      "base_utf8_sha256": "1528b81e8468818ead13826d6c73b67493e97cc6d2c95c1dc3f3c667b2978b43",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53677,
+      "osmania_line_excerpt": "ato ror aplutād aplute",
+      "osmania_extracted_sutrapatha_line": 2658,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.114",
+      "devanagari": "हशि च",
+      "iast_printed": "haśi ca",
+      "base_utf8_sha256": "3928498d050db1196dd24960e3949707a99cde92b3460b5cd18b09ac3522cdbb",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53703,
+      "osmania_line_excerpt": "haśi ca",
+      "osmania_extracted_sutrapatha_line": 2659,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        41
+      ]
+    },
+    {
+      "id": "6.1.115",
+      "devanagari": "प्रकृत्याऽन्तःपादमव्यपरे",
+      "iast_printed": "prakṛtyā’ntaḥpādamavyapare",
+      "base_utf8_sha256": "1967dfa811968c8dd4375c0e2954634e373dd8dd3e58798447834e595c04e08d",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53716,
+      "osmania_line_excerpt": "prakṛtyā 'ntaḥpādam avyapare",
+      "osmania_extracted_sutrapatha_line": 2660,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.122",
+      "devanagari": "सर्वत्र विभाषा गोः",
+      "iast_printed": "sarvatra vibhāṣā goḥ",
+      "base_utf8_sha256": "3c4b9600148299d2763777c86e8c1ec0359abdca07eeabcf42c94b9d259dbba7",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53844,
+      "osmania_line_excerpt": "sarvatra vibhāṣā goḥ",
+      "osmania_extracted_sutrapatha_line": 2667,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.123",
+      "devanagari": "अवङ् स्फोटायनस्य",
+      "iast_printed": "avaṅ sphoṭāyanasya",
+      "base_utf8_sha256": "3b9ecb6140fef406a16d0b55b8eaabcbfff5182c2ff50dc96444884d268796c2",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53857,
+      "osmania_line_excerpt": "avaṅ sphoṭāyanasya",
+      "osmania_extracted_sutrapatha_line": 2668,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.124",
+      "devanagari": "इन्द्रे च (नित्यम्)",
+      "iast_printed": "indre ca (nityam)",
+      "base_utf8_sha256": "c9c010aaf591f78b0001e6c0ca9cf864e96c25be5a3f8e9775b608b7926c6bce",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53879,
+      "osmania_line_excerpt": "indre ca nityam",
+      "osmania_extracted_sutrapatha_line": 2669,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "6.1.125",
+      "devanagari": "प्लुतप्रगृह्या अचि नित्यम्",
+      "iast_printed": "plutapragṛhyā aci nityam",
+      "base_utf8_sha256": "6b34b79ac06ff26f51d7a473d2aec2cb8ae35b952bcb71c4072b9c72d4eb7d55",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 53892,
+      "osmania_line_excerpt": "pluta-pragṛhyā aci",
+      "osmania_extracted_sutrapatha_line": 2670,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The base includes nityam. The Osmania heading ends with aci; its commentary explicitly carries nitya forward."
+    },
+    {
+      "id": "6.3.68",
+      "devanagari": "इच एकाचोऽम्प्रत्ययवच्च",
+      "iast_printed": "ica ekāco’mpratyayavacca",
+      "base_utf8_sha256": "24c034c82950b23aeb7f63789ed55fd2753d954fffcfdd8241defe164669decf",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 61758,
+      "osmania_line_excerpt": "ica ekāco 'mpratyayavac ca",
+      "osmania_extracted_sutrapatha_line": 3037,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        10
+      ]
+    },
+    {
+      "id": "7.2.8",
+      "devanagari": "नेड् वशि कृति",
+      "iast_printed": "neḍ vaśi kṛti",
+      "base_utf8_sha256": "ecd535f27b52b22190c865b78cf377773b3392362d1d173d6d4ce0e390109f52",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 69272,
+      "osmania_line_excerpt": "na-iḍ vaśi kṛti",
+      "osmania_extracted_sutrapatha_line": 3398,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        37
+      ],
+      "comparison_note": "The electronic line separates na-iḍ; the base prints sandhi neḍ."
+    },
+    {
+      "id": "7.2.35",
+      "devanagari": "आर्धधातुकस्येड् वलादेः",
+      "iast_printed": "ārdhadhātukasyeḍ valādeḥ",
+      "base_utf8_sha256": "fa085145b747d8a408722b62995b6f31a9247ee68f56297848376f0c67c4ccef",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 70147,
+      "osmania_line_excerpt": "ārdhadhātukasya+iḍ valādeḥ",
+      "osmania_extracted_sutrapatha_line": 3425,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The electronic line marks the join between ārdhadhātukasya and iḍ, while the base prints sandhi."
+    },
+    {
+      "id": "7.2.76",
+      "devanagari": "रुदादिभ्यः सार्वधातुके",
+      "iast_printed": "rudādibhyaḥ sārvadhātuke",
+      "base_utf8_sha256": "1af52f0c6bc085b0a3254bfec5b15296d6f3e310bafc4f5d6b62a052411e0cca",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 71034,
+      "osmania_line_excerpt": "rudādibhyaḥ sārvadhātuke",
+      "osmania_extracted_sutrapatha_line": 3466,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "7.3.101",
+      "devanagari": "अतो दीर्घो यञि",
+      "iast_printed": "ato dīrgho yañi",
+      "base_utf8_sha256": "f064f1176b5072c2b0e4e5ff953f9cab3addf341d848780d10bdb256cbfc300a",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 74082,
+      "osmania_line_excerpt": "ato dīrgho yañi",
+      "osmania_extracted_sutrapatha_line": 3610,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        30
+      ]
+    },
+    {
+      "id": "7.4.61",
+      "devanagari": "शर्पूर्वाः खयः",
+      "iast_printed": "śarpūrvāḥ khayaḥ",
+      "base_utf8_sha256": "1e1e99041055f524feb2b4e549b8ddb23574a2cd0c279ad8366410d7c113a109",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 75586,
+      "osmania_line_excerpt": "śarpūrvāḥ khayaḥ",
+      "osmania_extracted_sutrapatha_line": 3691,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        38
+      ]
+    },
+    {
+      "id": "8.1.16",
+      "devanagari": "पदस्य",
+      "iast_printed": "padasya",
+      "base_utf8_sha256": "6d32f979cf2eaca0f8b7535a8c17d76046aaca5fc1e482730a517a390ca1963f",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 76682,
+      "osmania_line_excerpt": "padasya",
+      "osmania_extracted_sutrapatha_line": 3744,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "8.2.1",
+      "devanagari": "पूर्वत्रासिद्धम्",
+      "iast_printed": "pūrvatrāsiddham",
+      "base_utf8_sha256": "3811496d711f82effbffe29d1dc170a875cfe4b759bc3152dec81610a61c7be5",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 77912,
+      "osmania_line_excerpt": "pūrvatra asiddham",
+      "osmania_extracted_sutrapatha_line": 3804,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The electronic line separates pūrvatra and asiddham; the base prints sandhi."
+    },
+    {
+      "id": "8.2.26",
+      "devanagari": "झलो झलि",
+      "iast_printed": "jhalo jhali",
+      "base_utf8_sha256": "c8f0180f8de1af7d23ea8043fd2a906531e906d78959e2285ecbd6ea8d63f777",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 78608,
+      "osmania_line_excerpt": "jhalo jhali",
+      "osmania_extracted_sutrapatha_line": 3829,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        24
+      ]
+    },
+    {
+      "id": "8.2.29",
+      "devanagari": "स्कोः संयोगाद्योरन्ते च",
+      "iast_printed": "skoḥ saṃyogādyorante ca",
+      "base_utf8_sha256": "258f4a485264ddb375956950944784d40552d7ae63842a79cf222a5902a5d3d2",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 78673,
+      "osmania_line_excerpt": "s-koḥ saṃyoga-ādyor ante ca",
+      "osmania_extracted_sutrapatha_line": 3832,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The digital commentary separates the initials and the join in saṃyoga-ādyor; the base prints the coalesced vowels."
+    },
+    {
+      "id": "8.2.32",
+      "devanagari": "दादेर्धातोर्घः",
+      "iast_printed": "dāderdhātorghaḥ",
+      "base_utf8_sha256": "c7d72e231270cd07824a9de1bc8ca7bc6469bf5fb86a8f87039619e105ede13e",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 78746,
+      "osmania_line_excerpt": "dāder dhātor ghaḥ",
+      "osmania_extracted_sutrapatha_line": 3835,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "8.2.37",
+      "devanagari": "एकाचो बशो भष् झषन्तस्य स्ध्वोः",
+      "iast_printed": "ekāco baśo bhaṣ jhaṣantasya sdhvoḥ",
+      "base_utf8_sha256": "3b087bfb84e92f0a2cbfe41a3be2dc30ebe01af72d0bd3989e293abc5aca9442",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 78885,
+      "osmania_line_excerpt": "ekāco baśo bhaṣ jhaṣantasya s-dhvoḥ",
+      "osmania_extracted_sutrapatha_line": 3840,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "8.2.66",
+      "devanagari": "ससजुषो रुँः",
+      "iast_printed": "sasajuṣo rum̐ḥ",
+      "base_utf8_sha256": "6cf88b7004fe178b475357c06b99edf8fb75141f7f0cd5d64ffe013171d2e68b",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 79518,
+      "osmania_line_excerpt": "sa-sajuṣo ruḥ",
+      "osmania_extracted_sutrapatha_line": 3869,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The base explicitly marks nasalisation in ru with candrabindu; the GRETIL roman heading omits this sign."
+    },
+    {
+      "id": "8.3.6",
+      "devanagari": "पुमः खय्यम्परे",
+      "iast_printed": "pumaḥ khayyampare",
+      "base_utf8_sha256": "ef0bc2c12c484393b8b3944206972c1d3428c97944a23af1012a4728377fdbaa",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80439,
+      "osmania_line_excerpt": "pumaḥ khayyampare",
+      "osmania_extracted_sutrapatha_line": 3918,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        6,
+        16
+      ]
+    },
+    {
+      "id": "8.3.7",
+      "devanagari": "नश्छव्यप्रशान्",
+      "iast_printed": "naśchavyapraśān",
+      "base_utf8_sha256": "4d154cdd6756f917bc327ec0f99eda0155a3f2605d415acd77d920035769e68c",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80450,
+      "osmania_line_excerpt": "naśchavyapraśān",
+      "osmania_extracted_sutrapatha_line": 3919,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        20
+      ]
+    },
+    {
+      "id": "8.3.17",
+      "devanagari": "भोभगोअघोअपूर्वस्य योऽशि",
+      "iast_printed": "bhobhagoaghoapūrvasya yo’śi",
+      "base_utf8_sha256": "5596e223448634a52d66ae7ef7b1f21c576e011564d9eb54b8f46e72c8e830c3",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80668,
+      "osmania_line_excerpt": "bho-bhago-agho-apūrvasya yo 'śi",
+      "osmania_extracted_sutrapatha_line": 3929,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        8
+      ]
+    },
+    {
+      "id": "8.3.19",
+      "devanagari": "लोपः शाकल्यस्य",
+      "iast_printed": "lopaḥ śākalyasya",
+      "base_utf8_sha256": "02cce9755a8bea0cd00653528127745f79c56988cfb4aadff2bf9e255d4937a1",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80723,
+      "osmania_line_excerpt": "lopaḥ śākalyasya",
+      "osmania_extracted_sutrapatha_line": 3931,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": []
+    },
+    {
+      "id": "8.3.22",
+      "devanagari": "हलि सर्वेषाम्",
+      "iast_printed": "hali sarveṣām",
+      "base_utf8_sha256": "107ac5df82a64e9c5e4d9102f8b02839f71072f5bc2111a5c95e6256b1f9a202",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80779,
+      "osmania_line_excerpt": "hali sarveṣāṃ",
+      "osmania_extracted_sutrapatha_line": 3934,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [],
+      "comparison_note": "The base spells the word-final nasal with m; the GRETIL heading uses anusvāra."
+    },
+    {
+      "id": "8.3.32",
+      "devanagari": "ङमो ह्रस्वादचि ङमुण्नित्यम्",
+      "iast_printed": "ṅamo hrasvādaci ṅamuṇnityam",
+      "base_utf8_sha256": "5f7b8d94025efd05520d88af0694e8b86a313c83f1d679d58024cdd0498b70dd",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80948,
+      "osmania_line_excerpt": "ṅamo hrasvād aci ṅamuṇ nityam",
+      "osmania_extracted_sutrapatha_line": 3944,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        18
+      ]
+    },
+    {
+      "id": "8.3.33",
+      "devanagari": "मय उञो वो वा",
+      "iast_printed": "maya uño vo vā",
+      "base_utf8_sha256": "66d431f78d8ec61a4c7d1f15967f72399fc895860f8e0cad2e0dc9a2a6cbfa0c",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 80974,
+      "osmania_line_excerpt": "maya uño vo vā",
+      "osmania_extracted_sutrapatha_line": 3945,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        29
+      ]
+    },
+    {
+      "id": "8.3.57",
+      "devanagari": "इण्कोः",
+      "iast_printed": "iṇkoḥ",
+      "base_utf8_sha256": "8dd984abd1626df5963ade2db7a4b809e65fbc782da3e3c795b62bc4f75193a9",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 81515,
+      "osmania_line_excerpt": "iṇ-koḥ",
+      "osmania_extracted_sutrapatha_line": 3969,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        11
+      ]
+    },
+    {
+      "id": "8.4.45",
+      "devanagari": "यरोऽनुनासिकेऽनुनासिको वा",
+      "iast_printed": "yaro’nunāsike’nunāsiko vā",
+      "base_utf8_sha256": "84cb27522d3e2bf49a434d77eab0e7c132af7e44a9db287247e75986021c8b7e",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 83777,
+      "osmania_line_excerpt": "yaro 'nunāsike 'nunāsiko vā",
+      "osmania_extracted_sutrapatha_line": 4075,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        34
+      ]
+    },
+    {
+      "id": "8.4.53",
+      "devanagari": "झलां जश् झशि",
+      "iast_printed": "jhalāṃ jaś jhaśi",
+      "base_utf8_sha256": "658f1f5658f8f8b845d0e3f2b6476060cee91258e657296e783d54176e5545d0",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 83940,
+      "osmania_line_excerpt": "jhalaṃ jaś jhaśi",
+      "osmania_extracted_sutrapatha_line": 4083,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        21,
+        25
+      ],
+      "comparison_note": "The base writes jhalāṃ with long ā; the GRETIL roman heading has jhalaṃ with short a."
+    },
+    {
+      "id": "8.4.54",
+      "devanagari": "अभ्यासे चर्च्च",
+      "iast_printed": "abhyāse carcca",
+      "base_utf8_sha256": "f7e52c9a779bd6566e535215a76b81ec967c06b77d5ccc74d772f40b96530282",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 83963,
+      "osmania_line_excerpt": "abhyāse carca",
+      "osmania_extracted_sutrapatha_line": 4084,
+      "agreement_after_removing_separators": false,
+      "concordance_rows": [
+        19
+      ],
+      "comparison_note": "The base prints a doubled c (carcca); the roman heading reads carca."
+    },
+    {
+      "id": "8.4.55",
+      "devanagari": "खरि च",
+      "iast_printed": "khari ca",
+      "base_utf8_sha256": "5c74ea0b6d9a798a432244f4298da2175f32ee50741288468f4f2dc845660f4d",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 83993,
+      "osmania_line_excerpt": "khari ca",
+      "osmania_extracted_sutrapatha_line": 4085,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        17
+      ]
+    },
+    {
+      "id": "8.4.58",
+      "devanagari": "अनुस्वारस्य ययि परसवर्णः",
+      "iast_printed": "anusvārasya yayi parasavarṇaḥ",
+      "base_utf8_sha256": "f4dc672a1e8ac68ca99f1bcab7ae463038d44008021509cc742cf2f5ec529f63",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 84044,
+      "osmania_line_excerpt": "anusvārasya yayi parasavarṇaḥ",
+      "osmania_extracted_sutrapatha_line": 4088,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        33
+      ]
+    },
+    {
+      "id": "8.4.62",
+      "devanagari": "झयो होऽन्यतरस्याम्",
+      "iast_printed": "jhayo ho’nyatarasyām",
+      "base_utf8_sha256": "6d9adf428aaee90ce3a76f51efc26efcef27866e7adf20385b5e197fe5eb0d29",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 84129,
+      "osmania_line_excerpt": "jhayo ho 'nyatarasyām",
+      "osmania_extracted_sutrapatha_line": 4092,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        22
+      ]
+    },
+    {
+      "id": "8.4.63",
+      "devanagari": "शश्छोऽटि",
+      "iast_printed": "śaścho’ṭi",
+      "base_utf8_sha256": "b6fadb6a09e7257c10e4e14460f181f678b6f8da2ac65e6826a1855d10164865",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 84148,
+      "osmania_line_excerpt": "śaścho 'ṭi",
+      "osmania_extracted_sutrapatha_line": 4093,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        3
+      ]
+    },
+    {
+      "id": "8.4.64",
+      "devanagari": "हलो यमां यमि लोपः",
+      "iast_printed": "halo yamāṃ yami lopaḥ",
+      "base_utf8_sha256": "0f901a58b83342db9113507d05a069879fd3611ae26ee1582705070ea0850f7b",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 84167,
+      "osmania_line_excerpt": "halo yamāṃ yami lopaḥ",
+      "osmania_extracted_sutrapatha_line": 4094,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        32
+      ]
+    },
+    {
+      "id": "8.4.65",
+      "devanagari": "झरो झरि सवर्णे",
+      "iast_printed": "jharo jhari savarṇe",
+      "base_utf8_sha256": "0fa0ae93f23718c2bfd3416c31e53487c68e6cc6310c32c6cb69601ae015a366",
+      "base_equal_to_printed": true,
+      "osmania_gretil_line": 84193,
+      "osmania_line_excerpt": "jharo jhari savarṇe",
+      "osmania_extracted_sutrapatha_line": 4095,
+      "agreement_after_removing_separators": true,
+      "concordance_rows": [
+        23
+      ]
+    }
+  ]
+}

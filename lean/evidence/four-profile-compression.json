@@ -1,0 +1,134 @@
+{
+  "subject": "Compression preserving any prescribed omissions on the first-occurrence fourteen-marker layouts",
+  "command": "python -B -X utf8 verification/doctoral_small_model.py",
+  "python_version": "3.12.14",
+  "exit_code": 0,
+  "layout": "Public source distribution, with the two listed scripts and four declared data inputs.",
+  "inputs": {
+    "verification/doctoral_small_model.py": "29c1b7259ce283ded0ab12aecd0c5e591d1ace5b94b05e627e06e3898ab3678f",
+    "verification/doctoral_markers.py": "000121938ec2fbd76b74e756f74c4638e1e21aa5a49e8b3a14914fabd54ba27a",
+    "sources/sanskrit_concordance.csv": "d384e96d724113eacf0f6e0e4993a75660f3553de8158e9ff4cb298068826e78",
+    "sources/printed-labels.tsv": "59ea5dd82ac1f2f9109691b7fb3837a05c6943274c657bd015fc4a98d732075c",
+    "sources/printed-memberships.json": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b",
+    "sources/sanskrit_sources.json": "bb0c6a076f1aa6b59067097de9f6349629a518e593475308be8bd82e8bbc74f3"
+  },
+  "profile_names": {
+    "source": "source names, source memberships",
+    "figure": "figure names, figure memberships",
+    "hybrid": "source names, figure memberships",
+    "reverse": "figure names, source memberships"
+  },
+  "profiles": {
+    "source": {
+      "ordered_end_union_sizes": [
+        3,
+        5,
+        2,
+        9,
+        13,
+        14,
+        19,
+        11,
+        5,
+        29,
+        6,
+        29,
+        32,
+        42
+      ],
+      "end_union_sum": 219,
+      "first_bound": 275,
+      "cover_sum": 145,
+      "second_bound": 200
+    },
+    "figure": {
+      "ordered_end_union_sizes": [
+        3,
+        5,
+        2,
+        9,
+        13,
+        14,
+        19,
+        11,
+        5,
+        29,
+        6,
+        29,
+        32,
+        42
+      ],
+      "end_union_sum": 219,
+      "first_bound": 275,
+      "cover_sum": 145,
+      "second_bound": 200
+    },
+    "hybrid": {
+      "ordered_end_union_sizes": [
+        3,
+        5,
+        2,
+        9,
+        13,
+        14,
+        19,
+        11,
+        10,
+        29,
+        6,
+        29,
+        32,
+        42
+      ],
+      "end_union_sum": 224,
+      "first_bound": 280,
+      "cover_sum": 150,
+      "second_bound": 205
+    },
+    "reverse": {
+      "ordered_end_union_sizes": [
+        3,
+        5,
+        2,
+        9,
+        13,
+        14,
+        19,
+        11,
+        5,
+        29,
+        6,
+        29,
+        32,
+        42
+      ],
+      "end_union_sum": 219,
+      "first_bound": 275,
+      "cover_sum": 145,
+      "second_bound": 200
+    }
+  },
+  "toy_layouts": 1264,
+  "toy_obligation_selections": 46080,
+  "mixed_witnesses": {
+    "source_names_figure_memberships": [
+      {
+        "length": 43,
+        "additional_omission": "row28"
+      },
+      {
+        "length": 44,
+        "additional_omission": "jhaRetroS"
+      }
+    ]
+  },
+  "stdout": [
+    "source [3, 5, 2, 9, 13, 14, 19, 11, 5, 29, 6, 29, 32, 42] 219 cover size 145 bound 200",
+    "critical coverings [['haL', 'haSh', 'jhaL', 'shaL'], ['haSh', 'jhaL', 'raL', 'shaL'], ['iN', 'jhaL', 'raL', 'shaL'], ['jhaL', 'raL', 'shaL', 'vaL']]",
+    "figure [3, 5, 2, 9, 13, 14, 19, 11, 5, 29, 6, 29, 32, 42] 219 cover size 145 bound 200",
+    "hybrid [3, 5, 2, 9, 13, 14, 19, 11, 10, 29, 6, 29, 32, 42] 224 cover size 150 bound 205",
+    "reverse [3, 5, 2, 9, 13, 14, 19, 11, 5, 29, 6, 29, 32, 42] 219 cover size 145 bound 200",
+    "toy layouts and obligation-subsets 1264 46080",
+    "exact mixed witnesses [(43, 'row28', [3, 5, 7, 9, 13, 14, 19, 21, 24, 29, 37, 39, 42, 43]), (44, 'jhaRetroS', [3, 5, 7, 9, 13, 14, 19, 21, 29, 30, 38, 40, 43, 44])]"
+  ]
+}

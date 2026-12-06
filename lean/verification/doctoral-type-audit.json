@@ -1,0 +1,233 @@
+{
+  "success": true,
+  "utc": "2026-12-06T05:09:06.108674+00:00",
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "audited_types": {
+    "Panini.Project3.ExtensionAssembly.publication": "ExtensionClaim",
+    "Panini.Project3.AllMarkers.history": "AllMarkers.HistoricalClaim",
+    "Panini.Project3.AllMarkers.editorial": "AllMarkers.SourceMinimumClaim",
+    "Panini.Project3.AllMarkers.printed": "AllMarkers.LiteralMinimumClaim",
+    "Panini.Project3.AllMarkers.sourceAddresses": "AllMarkers.AddressClaim AllMarkers.sourceName Edition.editorial",
+    "Panini.Project3.AllMarkers.figureAddresses": "AllMarkers.AddressClaim AllMarkers.figureName Edition.printed",
+    "Panini.Project3.AllMarkers.sourceLength": "AllMarkers.LengthClaim AllMarkers.sourceName Edition.editorial",
+    "Panini.Project3.AllMarkers.figureLength": "AllMarkers.LengthClaim AllMarkers.figureName Edition.printed",
+    "Panini.Project3.AllMarkers.mixed": "AllMarkers.MixedMinimumClaim",
+    "Panini.Project3.AllMarkers.finals": "AllMarkers.FinalClaim",
+    "Panini.Project3.AllMarkers.sourceQuartet": "AllMarkers.QuartetClaim AllMarkers.wordSource AllMarkers.sourceName Edition.editorial",
+    "Panini.Project3.AllMarkers.figureQuartet": "AllMarkers.QuartetClaim AllMarkers.wordFigure AllMarkers.figureName Edition.printed",
+    "Panini.Project3.DoctoralPanel.sourceOrder": "DoctoralPanel.SourceOrderClaim",
+    "Panini.Project3.DoctoralPanel.editorialSchedule": "DoctoralPanel.ScheduleClaim Edition.editorial",
+    "Panini.Project3.DoctoralPanel.printedSchedule": "DoctoralPanel.ScheduleClaim Edition.printed",
+    "Panini.Project3.DoctoralPanel.editorialCases": "DoctoralPanel.CaseClaim Edition.editorial",
+    "Panini.Project3.DoctoralPanel.printedCases": "DoctoralPanel.CaseClaim Edition.printed",
+    "Panini.Project3.DoctoralPanel.editorialLiterary": "DoctoralPanel.LiteraryClaim Edition.editorial",
+    "Panini.Project3.DoctoralPanel.printedLiterary": "DoctoralPanel.LiteraryClaim Edition.printed",
+    "Panini.Project3.DoctoralPanel.editorialIdentification": "DoctoralPanel.IdentifiesClaim Edition.editorial",
+    "Panini.Project3.DoctoralPanel.printedIdentification": "DoctoralPanel.IdentifiesClaim Edition.printed",
+    "Panini.Project3.DoctoralPanel.features": "DoctoralPanel.FeaturesClaim",
+    "Panini.Project3.DoctoralPanel.checked": "DoctoralPanel.PanelClaim",
+    "Panini.Project3.DoctoralPanel.Counts.patel": "DoctoralPanel.Counts.PatelClaim",
+    "Panini.Project3.DoctoralDiagram.correspondence": "DoctoralDiagram.CorrespondenceClaim",
+    "Panini.Project3.DoctoralDiagram.clarification": "DoctoralDiagram.ClarificationClaim",
+    "Panini.Project3.DoctoralDiagram.registered": "DoctoralDiagram.RegisteredClaim",
+    "Panini.Project3.DoctoralDiagram.planetBudget": "DoctoralDiagram.PlanetBudgetClaim",
+    "Panini.Project3.DoctoralAssembly.publication": "DoctoralClaim"
+  },
+  "per_declaration_axioms": {
+    "Panini.Project3.ExtensionAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.history": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.editorial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.sourceAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.figureAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.sourceLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.finals": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.sourceQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.sourceOrder": [
+      "propext"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.features": [
+      "propext"
+    ],
+    "Panini.Project3.DoctoralPanel.checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.Counts.patel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.correspondence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.clarification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.registered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.planetBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mutation_controls": {
+    "source-loss-bound": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "figure-loss-bound": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "cross-wired-loss": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "source-word-length": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "fixed-prefix-final-count": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "published-output": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "features-slot": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "patel-compatible-orders": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "all-marker-quartet-identity": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "planet-minimum": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "water-minimum": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "nested-minimum": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    },
+    "triangle-minimum": {
+      "accepted_positive": true,
+      "rejected_mutant": true,
+      "diagnostic": "Type mismatch"
+    }
+  },
+  "scope": "Historical native declaration and paired mutation checks. Probe outputs and axiom results refer to the original 29-target audit."
+}

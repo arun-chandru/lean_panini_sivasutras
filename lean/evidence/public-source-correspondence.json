@@ -1,0 +1,48 @@
+{
+  "module": "Spec",
+  "historical_source_sha256": "3151419c95cc9c8e70a264d1134755fa57d4ef83df6f84597169c9a589e28560",
+  "public_source_sha256": "f553764985b7536e59e27a3c789fd8554751bb508262d83c86f9e796296f74df",
+  "verified_change": "Two documentation comments were revised. All other bytes in the module match the verified prior source. The other 60 project modules match byte for byte.",
+  "comments": [
+    {
+      "comment": "Overview and the meaning of claim names",
+      "historical_lines": [
+        3,
+        9
+      ],
+      "historical_comment_sha256": "7a28b47b8cfd5be2d49a43377779a277243e7c6dfcc384ea9b0e474a174564c1",
+      "public_lines": [
+        3,
+        8
+      ],
+      "public_comment_sha256": "649a95df59e359160b79c1f85830eb8594b1f7a69eabddb224c0e16d8412fc9e"
+    },
+    {
+      "comment": "Source and figure transcriptions",
+      "historical_lines": [
+        61,
+        62
+      ],
+      "historical_comment_sha256": "e8c4df86907218b0d03537348f68394e06c1efe1bdf6cfc16324e7f0bbd0f593",
+      "public_lines": [
+        60,
+        61
+      ],
+      "public_comment_sha256": "6bde25aca6551e005ab038a82d18470c84b6bb1c5ed7c46736e9598de266dc12"
+    }
+  ],
+  "unchanged_segments": [
+    {
+      "bytes": 13,
+      "sha256": "288d4eb9a8dcfac5988ab80b01ff541ed759ef876e879996d4ceea500bdb02db"
+    },
+    {
+      "bytes": 1828,
+      "sha256": "8d754512770c00d3adfa88a64f4f7c2f05d36bb19ffcd5e06ef80165e4fc26d4"
+    },
+    {
+      "bytes": 8215,
+      "sha256": "7ef9165bae051141758b4cd4c64d2e232c635a6762ab371895d917ecf1807ade"
+    }
+  ]
+}

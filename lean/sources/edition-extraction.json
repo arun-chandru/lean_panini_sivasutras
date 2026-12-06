@@ -1,0 +1,49 @@
+{
+  "pdf_sha256": "32106c3d075620147854e3b3a184cea98e93bf544ae9a699e985758a4d3f2cbd",
+  "pdf_zero_based_page": 72,
+  "source": "Petersen, dissertation, Fig. 3.4, printed p. 65",
+  "pdfplumber": "0.11.9",
+  "coordinate_file": "printed-coordinates.json",
+  "coordinate_sha256": "2217faa9701f52fc99c96f550cd09b1f7cc03675dfb6d2647798ded4580f3ad1",
+  "rows": 41,
+  "columns": 42,
+  "compared_cells": 1722,
+  "printed_marks": 560,
+  "editorial_positive": 555,
+  "observed_cell_differences": [
+    {
+      "row": 28,
+      "figure_only": [
+        "b",
+        "d",
+        "g",
+        "j",
+        "ḍ"
+      ],
+      "editorial_only": []
+    }
+  ],
+  "observed_label_differences": [
+    [
+      18,
+      "ṇaM",
+      "ṅaM"
+    ],
+    [
+      28,
+      "bhaŚ",
+      "bhaṢ"
+    ]
+  ],
+  "h_row_cells": 504,
+  "five_row_cells": 210,
+  "marker_and_label_provenance": "Printed labels are keyed separately; numeric cross positions cannot determine their spelling.",
+  "inputs": {
+    "sound-columns.tsv": "21869cc4b2b97a6acd645cf6fc5fc0df1889ecc5b15f8c0562569e6129694cf9",
+    "editorial-intervals.tsv": "34c13253f589057c2562c1481f6aa0f5b552d60c26b486708db3b7466ccb3053",
+    "sanskrit_concordance.csv": "d384e96d724113eacf0f6e0e4993a75660f3553de8158e9ff4cb298068826e78",
+    "sanskrit_sources.json": "bb0c6a076f1aa6b59067097de9f6349629a518e593475308be8bd82e8bbc74f3",
+    "printed-labels.tsv": "59ea5dd82ac1f2f9109691b7fb3837a05c6943274c657bd015fc4a98d732075c"
+  },
+  "generated_lean_sha256": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578"
+}

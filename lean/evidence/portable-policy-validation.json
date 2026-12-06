@@ -1,0 +1,34 @@
+{
+  "scope": "Portable resource-policy path tested by recompiling the unaltered 43-target ReaderChecks source and a changed first central example against the clean public objects. The 61-module cold rebuild is the separate native-source-replay record.",
+  "compiler": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "tested_utc": "2026-12-06T17:54:01.048278+00:00",
+  "compiler_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "program_sha256": "923928f8ed1f353387ad4d94375b05949c7d62ef5f664e59a6eb524901c05bca",
+  "replay_sha256": "a41de4ce7f0316f1605b256a71348f8a44cc7f15764741dcbb4637765c9bb7e1",
+  "reader_checks_sha256": "6fb28a6d4fe1e99f6dbc0778d297d19498af9779d4c984b2fc0836724175e991",
+  "changed_input_sha256": "aadf4723d7b1e2dd612559176db9d44ff2abac3bdbb142468c58e8ab70c652f7",
+  "tests": {
+    "unaltered": {
+      "exit": 0,
+      "measured_peak_resident_bytes": 466927616,
+      "result": "43 registered target axiom lists reproduced"
+    },
+    "changed_first_proof": {
+      "exit": 1,
+      "measured_peak_resident_bytes": 460906496,
+      "result": "Lean rejected a figure proof supplied for the source question (Type mismatch)."
+    }
+  },
+  "options": [
+    "-j",
+    "1",
+    "-M",
+    "2048",
+    "-DElab.async=false"
+  ],
+  "resource_policy": {
+    "resident_mib": 900,
+    "lean_mib": 2048,
+    "trim_windows_working_set": false
+  }
+}

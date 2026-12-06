@@ -1,0 +1,58 @@
+{
+  "au_visible_by_following_vowel": {
+    "a": 6,
+    "i": 1,
+    "u": 1
+  },
+  "pdf_page_1based": 159,
+  "reported_tokens": 63,
+  "scope": "pūrvarūpa prose and Table 7.6, excluding adjacent Table 7.7",
+  "short_a_exception_tokens": 55,
+  "source": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Student_Thesis/Preeti_PhD.pdf",
+  "source_sha256": "c3dc6b5adbea99860a3a7fad1b963b9074a977315aeb002d47741c8e18d6bc99",
+  "surviving_bijections": [
+    [
+      "ay",
+      "av",
+      "āy",
+      "āv"
+    ],
+    [
+      "ay",
+      "āy",
+      "av",
+      "āv"
+    ],
+    [
+      "av",
+      "ay",
+      "āy",
+      "āv"
+    ],
+    [
+      "av",
+      "āy",
+      "ay",
+      "āv"
+    ],
+    [
+      "āy",
+      "ay",
+      "av",
+      "āv"
+    ],
+    [
+      "āy",
+      "av",
+      "ay",
+      "āv"
+    ]
+  ],
+  "table_input_order": [
+    "e",
+    "o",
+    "ai",
+    "au"
+  ],
+  "total_bijections": 24
+}

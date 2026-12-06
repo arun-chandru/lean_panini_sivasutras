@@ -1,0 +1,55 @@
+{
+  "scope": "Public edition data checks. The native proofs of unrestricted claims have a separate receipt. All paths are relative to the proof source root.",
+  "checked_utc": "2026-12-06T17:51:09.005652+00:00",
+  "matrix_reconstruction": {
+    "program": "ops/build_edition.py",
+    "source_pdf_sha256": "32106c3d075620147854e3b3a184cea98e93bf544ae9a699e985758a4d3f2cbd",
+    "page_zero_based": 72,
+    "cells": 1722,
+    "printed_marks": 560,
+    "editorial_positive": 555,
+    "identical_outputs": [
+      "Edition.lean",
+      "sources/printed-coordinates.json",
+      "sources/printed-memberships.json"
+    ]
+  },
+  "marker_schedules": "1,722 cells per matrix, two matched profiles and their finite controls; saved receipt reproduced by the public script.",
+  "quartet_sieve": {
+    "editorial": 101270,
+    "printed": 101270
+  },
+  "compression": {
+    "toy_layouts": 1264,
+    "toy_obligation_selections": 46080,
+    "number_of_profiles": 4
+  },
+  "pairs": "Both published pair classifications reproduced from the bundled data.",
+  "two_rule_panel": "Rechecked the pinned Sanskrit rule records and both literary witnesses, producing the saved panel data.",
+  "patel": {
+    "reported_tokens": 63,
+    "surviving_bijections": 6
+  },
+  "interval_diagrams": "Both context results reproduced by the public program from the bundled incidence tables.",
+  "files_sha256": {
+    "ops/build_edition.py": "11aa35d17f3526aeda4ddffb1967c298b178c0cdb596e587eb2e2b35219ff1d9",
+    "sources/edition-extraction.json": "3f59cbfcd15f89f167f422b1396d1d1683db4960c69b2e0bcafd97b1b0b8db26",
+    "sources/printed-coordinates.json": "2217faa9701f52fc99c96f550cd09b1f7cc03675dfb6d2647798ded4580f3ad1",
+    "sources/printed-memberships.json": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b",
+    "Edition.lean": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578",
+    "verification/doctoral_markers.py": "000121938ec2fbd76b74e756f74c4638e1e21aa5a49e8b3a14914fabd54ba27a",
+    "verification/doctoral-marker-crosscheck.json": "a2d244fd321d0b2f7f0836f9d5d58468f2dd220770384655559da37f4f6ebc4c",
+    "verification/doctoral_quartet_crosscheck.py": "ded2d575e41624fe725bf03e806b58416a826344e747e0b702bba61a33bb6f9e",
+    "verification/doctoral-quartet-crosscheck.json": "82e108c93d1fb0d903b039ac652ada85fc8ea6b05961ddd929b6080b28704c11",
+    "verification/doctoral_small_model.py": "29c1b7259ce283ded0ab12aecd0c5e591d1ace5b94b05e627e06e3898ab3678f",
+    "evidence/four-profile-compression.json": "008d4196c9aa421a250c7e623c1170f35ee40d4dea266a2698c2d60e48f1ec8a",
+    "verification/late_l_pair_audit.py": "aed0876b652ebbee09df6e410ce765cf090657c055e99947a888b2168f6f5fbf",
+    "evidence/late_l_pair_receipt.json": "163cb3b9544c1b46746ef73f609d141bd4da73b5b730e4e1971410ed6062f7bf",
+    "verification/doctoral_panel_replay.py": "6e8f27e31a68aed6521447d1ec4fbcb82e5fbd2dd748e3e4d5e5c94217e0bcc6",
+    "verification/doctoral-panel-replay.json": "d35e4fa1126808f868d5cc073e0ede537a657acbd67c48782c3a191dd6bf8efa",
+    "verification/doctoral_panel_patel_replay.py": "25a0bf22ae20af9915abed19a2c83bded0a275c91c5cb9e7068551c8e6b69fa3",
+    "verification/doctoral-panel-patel-replay.json": "cef23d367c7de43a3f0774943ebb6eb31ebe5cd575d6fa775b6931b2512a8209",
+    "verification/doctoral_diagram_replay.py": "8a52cf781b9302d5c6f8ff6a4c662dac25dd6da15ea7c1c2af79051c963c4d3e",
+    "verification/doctoral-diagram-replay.json": "728b5653d14568552fc6d0ea9e0b659d05155764a01875daec4f7252c85f3552"
+  }
+}

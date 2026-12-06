@@ -1,0 +1,168 @@
+{
+  "editions": {
+    "editorial": {
+      "after_eleven_conflicts": [
+        [
+          "haL",
+          "haSh",
+          "jhaL",
+          "shaL"
+        ],
+        [
+          "haSh",
+          "jhaL",
+          "raL",
+          "shaL"
+        ],
+        [
+          "iN",
+          "jhaL",
+          "raL",
+          "shaL"
+        ],
+        [
+          "jhaL",
+          "raL",
+          "shaL",
+          "vaL"
+        ]
+      ],
+      "all_quartets": 101270,
+      "single_additional_conflict_results": {
+        "yaM": {
+          "endpoint": 7,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaR": {
+          "endpoint": 13,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaY": {
+          "endpoint": 12,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaÑ": {
+          "endpoint": 8,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaṆ": {
+          "endpoint": 6,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        }
+      },
+      "yar_surface_name": "yaR",
+      "yay_surface_name": "yaY"
+    },
+    "printed": {
+      "after_eleven_conflicts": [
+        [
+          "haL",
+          "haSh",
+          "jhaL",
+          "shaL"
+        ],
+        [
+          "haSh",
+          "jhaL",
+          "raL",
+          "shaL"
+        ],
+        [
+          "iN",
+          "jhaL",
+          "raL",
+          "shaL"
+        ],
+        [
+          "jhaL",
+          "raL",
+          "shaL",
+          "vaL"
+        ]
+      ],
+      "all_quartets": 101270,
+      "single_additional_conflict_results": {
+        "yaM": {
+          "endpoint": 7,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaR": {
+          "endpoint": 13,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaY": {
+          "endpoint": 12,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaÑ": {
+          "endpoint": 8,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        },
+        "yaṆ": {
+          "endpoint": 6,
+          "retained_quartet": [
+            "jhaL",
+            "raL",
+            "shaL",
+            "vaL"
+          ]
+        }
+      },
+      "yar_surface_name": "yaR",
+      "yay_surface_name": "yaY"
+    }
+  },
+  "input_sha256": {
+    "printed-labels.tsv": "59ea5dd82ac1f2f9109691b7fb3837a05c6943274c657bd015fc4a98d732075c",
+    "printed-memberships.json": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b",
+    "sanskrit_concordance.csv": "d384e96d724113eacf0f6e0e4993a75660f3553de8158e9ff4cb298068826e78",
+    "sanskrit_sources.json": "bb0c6a076f1aa6b59067097de9f6349629a518e593475308be8bd82e8bbc74f3"
+  },
+  "kasika_sha256": "e78965557a6fad30157832af2533bae6e4219ac6a7b22d00dab834528a9ff353",
+  "scope": "Necessary all-length conflicts; attainment uses separately checked 43-position witnesses."
+}

@@ -1,0 +1,833 @@
+{
+  "schema": 1,
+  "started_utc": "2026-12-06T17:44:48.077644+00:00",
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_executable_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "manifest_sha256": "11d657b6663c277dfa28675493610e0d161e946f31f2ff3bdeec3126b2d7e0fc",
+  "source_only_build": true,
+  "resumed_modules": 0,
+  "options": [
+    "-j",
+    "1",
+    "-M",
+    "1600",
+    "-DElab.async=false"
+  ],
+  "modules": [
+    {
+      "module": "Spec",
+      "source_sha256": "f553764985b7536e59e27a3c789fd8554751bb508262d83c86f9e796296f74df",
+      "object_sha256": "bc2f05cc7a806df63211068be1c150c351fa378073bcfa0ac4c629a490ab7e78",
+      "object_bytes": 1239888,
+      "peak_resident_bytes": 304918528,
+      "working_set_trims": 0,
+      "seconds": 1.563,
+      "warnings": []
+    },
+    {
+      "module": "Edition",
+      "source_sha256": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578",
+      "object_sha256": "fef055d30f884b3d3ae4651414c13f00acde4de2c35c9d69f5b9c36130fbbb2b",
+      "object_bytes": 711648,
+      "peak_resident_bytes": 295387136,
+      "working_set_trims": 0,
+      "seconds": 1.36,
+      "warnings": []
+    },
+    {
+      "module": "EditionProofs",
+      "source_sha256": "bb63c7898714032923b287b2d19226f9e57a1ea657284610c1dfe387cb30cdfa",
+      "object_sha256": "5e17e75832fbbb6ed5407eb7a83230e469208522c6602133952510352d35c0db",
+      "object_bytes": 441032,
+      "peak_resident_bytes": 582656000,
+      "working_set_trims": 0,
+      "seconds": 11.282,
+      "warnings": []
+    },
+    {
+      "module": "IntervalObstruction",
+      "source_sha256": "ddfe37cedf1a1c7001946bfbaad10a9e65cad9c6058f8e0306136a24f64c5a02",
+      "object_sha256": "23a7a36d9bfe6fb52bf9e9073aec3dd53d50bbb7011fcf15a6a897e70ff803e8",
+      "object_bytes": 463160,
+      "peak_resident_bytes": 479600640,
+      "working_set_trims": 0,
+      "seconds": 71.015,
+      "warnings": []
+    },
+    {
+      "module": "RepairData",
+      "source_sha256": "3260e4bbf36d4c74aedac5e1a6824125ed2bd7d538aa63886d9d99b580e508b9",
+      "object_sha256": "5afed5efa537b1d322b11ba00996b138e11541c4a2185213754d69caba4b7c98",
+      "object_bytes": 606360,
+      "peak_resident_bytes": 295604224,
+      "working_set_trims": 0,
+      "seconds": 6.781,
+      "warnings": []
+    },
+    {
+      "module": "Repair",
+      "source_sha256": "2fce03f61606c806754adb494bd13718d8d83da825759b3b66d9f58fb639fbb7",
+      "object_sha256": "ea225ca610abab48b3309dae6eac6f10d6d2b56196d3bdc2919489692a4e0249",
+      "object_bytes": 633872,
+      "peak_resident_bytes": 776843264,
+      "working_set_trims": 1,
+      "seconds": 49.672,
+      "warnings": []
+    },
+    {
+      "module": "HistoricalEnds",
+      "source_sha256": "80c62c698da15d705ec2f37c44cdd15e6db0e3574fac089ee8eb6b279b9dce8c",
+      "object_sha256": "8b0ab775de00fae59ba60507fdf7afdb05cd9adb80a56836490c8925199e4cde",
+      "object_bytes": 279520,
+      "peak_resident_bytes": 718663680,
+      "working_set_trims": 0,
+      "seconds": 27.734,
+      "warnings": [
+        "HistoricalEnds.lean:18:58: warning: `if_true` has been deprecated: Use `ite_true` instead"
+      ]
+    },
+    {
+      "module": "StockBase",
+      "source_sha256": "0089fe237c7146f57fcf5a6bf85178c9485b2d70507296f74128c824566bacaa",
+      "object_sha256": "745de772507b1895363d91306fe84c1eddfc5682979552291dc1e64a84cc711c",
+      "object_bytes": 373584,
+      "peak_resident_bytes": 492269568,
+      "working_set_trims": 0,
+      "seconds": 4.312,
+      "warnings": [
+        "StockBase.lean:40:56: warning: This simp argument is unused:"
+      ]
+    },
+    {
+      "module": "Stock",
+      "source_sha256": "0186556279f45033d3fe946409e2aa4a2d8e37b87604221dd343ac90b4b103a5",
+      "object_sha256": "242e2fd13f4f029d6113090394258860036bc9a9aa98381e92a229809c884ff3",
+      "object_bytes": 6880,
+      "peak_resident_bytes": 459255808,
+      "working_set_trims": 0,
+      "seconds": 1.328,
+      "warnings": []
+    },
+    {
+      "module": "CompanionGeometry",
+      "source_sha256": "9a6717fb06e27bf5eb2ffd712df6a9d8cba26a0f914bb1ad4307c68458e93def",
+      "object_sha256": "9fce3eb5ac673eb38ab44125ca5a7291c900ce5050e5f723d8f72524cd601dfa",
+      "object_bytes": 524136,
+      "peak_resident_bytes": 486580224,
+      "working_set_trims": 0,
+      "seconds": 2.157,
+      "warnings": [
+        "CompanionGeometry.lean:24:14: warning: This simp argument is unused:",
+        "CompanionGeometry.lean:33:14: warning: This simp argument is unused:"
+      ]
+    },
+    {
+      "module": "CompanionUpper",
+      "source_sha256": "c87032a98c2871cfdacf5902008a3cc736657a83ff73fe23ebe58f20207a346d",
+      "object_sha256": "31afb67156ed1a0f5e1ebaba0fcc9f40900e1b5ed30dbbbd4d8d83a2791d0dcd",
+      "object_bytes": 427936,
+      "peak_resident_bytes": 301101056,
+      "working_set_trims": 0,
+      "seconds": 2.109,
+      "warnings": []
+    },
+    {
+      "module": "CompanionCapacity",
+      "source_sha256": "451104f2dd96b798db27fa2b67c48bf9ec02d32f5bcefe20ff15491f4f9c8773",
+      "object_sha256": "425eb0e3c06d75456345340de69d62f855d7eb8ed0a3c9b81c0cd5344103bb58",
+      "object_bytes": 26808,
+      "peak_resident_bytes": 461570048,
+      "working_set_trims": 0,
+      "seconds": 1.516,
+      "warnings": []
+    },
+    {
+      "module": "CompanionCost",
+      "source_sha256": "a637074c06f878567f724a6e7d5267b9e2877bd5b0c809ddb2d104e7af65a892",
+      "object_sha256": "3024431b4e02e6f5bfbe6c6cb1fb769b16bbddf2c5278de21222fd6917513d6d",
+      "object_bytes": 1034224,
+      "peak_resident_bytes": 497893376,
+      "working_set_trims": 0,
+      "seconds": 4.0,
+      "warnings": []
+    },
+    {
+      "module": "SanskritFive",
+      "source_sha256": "03442705811be2970dabdf0119fa8eca8935adde573a4ec2bc736f25ba00796e",
+      "object_sha256": "a389a46a1822710a37e01f14f5da1fe4e20d67266482e17a7713ff750fe5ec13",
+      "object_bytes": 481952,
+      "peak_resident_bytes": 296325120,
+      "working_set_trims": 0,
+      "seconds": 1.953,
+      "warnings": []
+    },
+    {
+      "module": "Assembly",
+      "source_sha256": "4132f9a9c5d0a26c94aca332f4c9de965de586aff1fdd2820b55a034bc027ca6",
+      "object_sha256": "bd826f4b6a81fac177f5662c35b5591eda5b4ba7da7a3323f19240fcf9ef6f56",
+      "object_bytes": 11760,
+      "peak_resident_bytes": 460627968,
+      "working_set_trims": 0,
+      "seconds": 1.719,
+      "warnings": []
+    },
+    {
+      "module": "NamedInitialSpec",
+      "source_sha256": "c5f1ffe35eaaf79f7e27be6e4b6d908c2ac41bf7539cfab6f42de206bee322da",
+      "object_sha256": "f200f79686a757075cfbab8807bc622931d0152a6342b29e3a4a608544f4e0d3",
+      "object_bytes": 15304,
+      "peak_resident_bytes": 275378176,
+      "working_set_trims": 0,
+      "seconds": 0.891,
+      "warnings": []
+    },
+    {
+      "module": "NamedInitialGeometry",
+      "source_sha256": "9da48a609d7f300ef27cc24240c730661f5a8a31b656f1b5a6ae32d0edf10672",
+      "object_sha256": "a2f24cb21b12c6156448a65d6b53c75901379cb36000c836f8f1eaf3dde7cc4c",
+      "object_bytes": 249864,
+      "peak_resident_bytes": 471064576,
+      "working_set_trims": 0,
+      "seconds": 2.281,
+      "warnings": []
+    },
+    {
+      "module": "NamedInitialWitness",
+      "source_sha256": "e6aa9d20baad91ae1a1fb9928f772c7aab1856e95da8bbcde6839f0aab9ebddd",
+      "object_sha256": "55d9c7fe8234b4f747f9cda178ce98b3f3420c5babaac89dfa770e70c3e1f362",
+      "object_bytes": 332024,
+      "peak_resident_bytes": 575668224,
+      "working_set_trims": 0,
+      "seconds": 9.282,
+      "warnings": []
+    },
+    {
+      "module": "NamedInitial",
+      "source_sha256": "8a75a8e52221a1e24f1e5adb589b1e2becc5aa11b1966c8a246b7b779ce86fb8",
+      "object_sha256": "67e477537a76364be10b6e51a43bd48fea92bb04e3d3db1a6b8358bb52109947",
+      "object_bytes": 153448,
+      "peak_resident_bytes": 483762176,
+      "working_set_trims": 0,
+      "seconds": 2.094,
+      "warnings": []
+    },
+    {
+      "module": "NamedInitialControls",
+      "source_sha256": "545dc418fbb418f0f543776490b94351185fbfab4e26a701d87a569f38f45ef7",
+      "object_sha256": "0d83caa31de021d5a8521a102524059879f6467697bbd3b400b541170f873aee",
+      "object_bytes": 131088,
+      "peak_resident_bytes": 771571712,
+      "working_set_trims": 0,
+      "seconds": 9.219,
+      "warnings": []
+    },
+    {
+      "module": "NamedMarkerSpec",
+      "source_sha256": "fe02addbbf0c51eb81bad25920b81f042480944d7d366e6ec30fd25761345781",
+      "object_sha256": "d615ca20028eb536032da058a3c7efbe1490890a8b8f78f6f5be839c590a3a8b",
+      "object_bytes": 16480,
+      "peak_resident_bytes": 275337216,
+      "working_set_trims": 0,
+      "seconds": 0.781,
+      "warnings": []
+    },
+    {
+      "module": "NamedMarker",
+      "source_sha256": "20b38c0d5390043d557d9c16a7bee9714ce50b975655532515898e9b8d6149c9",
+      "object_sha256": "90165c2c59b873d46c2eb85c5855916f9b58731057b7d54934ed249406dc620e",
+      "object_bytes": 337464,
+      "peak_resident_bytes": 546357248,
+      "working_set_trims": 0,
+      "seconds": 3.625,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassSpec",
+      "source_sha256": "3862d6e69ce7a167423a1bea95b8debf711141c7995588f2c65da12708044c7f",
+      "object_sha256": "d44e8f5a4712282175b1a85a096e4c242313e8d42d451b64904218c32574e44c",
+      "object_bytes": 82200,
+      "peak_resident_bytes": 285519872,
+      "working_set_trims": 0,
+      "seconds": 1.016,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassProof",
+      "source_sha256": "dd2a1b39a55330937693bd65f1b2d49e5e0aea858ed619dfe53c7975f2f1c090",
+      "object_sha256": "e02d9bbe3d56f63249fcb581ff9235a8c03d673ab2a31c4788a4479e48854fb8",
+      "object_bytes": 802912,
+      "peak_resident_bytes": 496459776,
+      "working_set_trims": 0,
+      "seconds": 2.406,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassMinimalSpec",
+      "source_sha256": "9ccd88cf22e99dee475c92d70042b3599753dbbd7126f0efe4f56db4450b1480",
+      "object_sha256": "066430cdf509e20b9091f3f16fe1d81aa57274a6ad7c46bc731e7ab2be9dc457",
+      "object_bytes": 10360,
+      "peak_resident_bytes": 275165184,
+      "working_set_trims": 0,
+      "seconds": 0.812,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassChoiceSpec",
+      "source_sha256": "425fea899546a1641ed9e697a2b848a9cf67569bd77c28144d8c9204ab47e150",
+      "object_sha256": "d93c202a00e8abe77508f5d4fffa7df1b471da90a100adf1e89112136f4b5a58",
+      "object_bytes": 14336,
+      "peak_resident_bytes": 275427328,
+      "working_set_trims": 0,
+      "seconds": 0.766,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassChoice",
+      "source_sha256": "9077fd11f0f3da4fb9ee31469078f3e5818525b0a091a15c4623d3cb2d103b16",
+      "object_sha256": "992563e32dbfb56599a86e7841b46a481735775fba99e228259f08021d31ec68",
+      "object_bytes": 1591904,
+      "peak_resident_bytes": 515457024,
+      "working_set_trims": 0,
+      "seconds": 4.734,
+      "warnings": []
+    },
+    {
+      "module": "ThreeClassMinimal",
+      "source_sha256": "fbdadaa467f002d5c553fb2d833a30561fe07b45eda6ec655dc2ce9dff751562",
+      "object_sha256": "2ae31fdc10e2003fe28e1bc191d6a81e86bfddcb4c70ebebdf66312cb9302fde",
+      "object_bytes": 144728,
+      "peak_resident_bytes": 501301248,
+      "working_set_trims": 0,
+      "seconds": 1.797,
+      "warnings": []
+    },
+    {
+      "module": "Rule8237Spec",
+      "source_sha256": "855c1a2e871e5be506d5c8ef857e2522439e3c4c369b0adff34842fb3c7658a3",
+      "object_sha256": "151ee62793523f8af6e3f8e8d1737ade2d0d0ce993dcc402e106047a51dd19ae",
+      "object_bytes": 300264,
+      "peak_resident_bytes": 292106240,
+      "working_set_trims": 0,
+      "seconds": 1.297,
+      "warnings": []
+    },
+    {
+      "module": "Rule8237",
+      "source_sha256": "518b6e14dafaf12b5e66b012ef5b9571c39aeeb7f609de401cf365b5c9c0f118",
+      "object_sha256": "21e2f5f7ebde565615f6fac87831d2fba313eb4b67ccf7b4b4f71c9c911c6322",
+      "object_bytes": 419888,
+      "peak_resident_bytes": 461041664,
+      "working_set_trims": 0,
+      "seconds": 4.656,
+      "warnings": []
+    },
+    {
+      "module": "SetDiagramSpec",
+      "source_sha256": "830da5ce2421d8086a8d36bfbffd75c3b2b11961c29b231fb2aa3749c7aa2521",
+      "object_sha256": "5434b90dddf13fdc685aa775b6ff5f695f5fdcc043ee9be04eaecf29fc83a847",
+      "object_bytes": 178608,
+      "peak_resident_bytes": 286650368,
+      "working_set_trims": 0,
+      "seconds": 1.156,
+      "warnings": []
+    },
+    {
+      "module": "SetDiagram",
+      "source_sha256": "3835593455e6c84c8b5ab8d16c8728bb3020e6a25fe96f143a95fb7b525806cd",
+      "object_sha256": "2865022edc34395ffad443970143675e8165b70a7d7309e7a368b404ffd9d8a8",
+      "object_bytes": 710056,
+      "peak_resident_bytes": 489439232,
+      "working_set_trims": 0,
+      "seconds": 2.64,
+      "warnings": []
+    },
+    {
+      "module": "ExtensionSpec",
+      "source_sha256": "86f6e9dfc1396892a70471661023a46a2d70f05b38c15685b068659f34b34ee9",
+      "object_sha256": "10e4b60981d30a0574ebb2d14a8432ffe5514d5d0be3bbaadbaf88ddd24814be",
+      "object_bytes": 12528,
+      "peak_resident_bytes": 275783680,
+      "working_set_trims": 0,
+      "seconds": 0.782,
+      "warnings": []
+    },
+    {
+      "module": "ExtensionAssembly",
+      "source_sha256": "f60915fe317aca812891e3c30faca6a210fabd8b136e87b3c271407f06d24f16",
+      "object_sha256": "68cb4ff6bc770904709c0da72393618ff6a50e385085875daf46790119080783",
+      "object_bytes": 18120,
+      "peak_resident_bytes": 461930496,
+      "working_set_trims": 0,
+      "seconds": 1.438,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralMarkerSpec",
+      "source_sha256": "0a3de8277a051ef37491631a0a5579167a149b7e6ae50daf08251efda05af8b5",
+      "object_sha256": "cc9f1e53fdd1aea19f8a0efe6e35e42970613807ddbd37e12bae4048927c6483",
+      "object_bytes": 272792,
+      "peak_resident_bytes": 290422784,
+      "working_set_trims": 0,
+      "seconds": 1.109,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralMarkerReadback",
+      "source_sha256": "bc330a966566e5c58c97d6b2c3edee4dee35f5460e40d20c6eb7bbeb781a4ff8",
+      "object_sha256": "e6056fc67d04f00acfa6050a72475ee2f2eff36a7a137e42d56d7f528600066b",
+      "object_bytes": 483096,
+      "peak_resident_bytes": 721776640,
+      "working_set_trims": 0,
+      "seconds": 31.297,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralMarker",
+      "source_sha256": "cd8dc13addb41d1fde2d3b57633240b35b9c1dd39c8abed316617a6d101573cb",
+      "object_sha256": "da36f4ab054ce690bb1c7d9589f40e9cd7e43ee736bc9227f3645331d70a6cb9",
+      "object_bytes": 237200,
+      "peak_resident_bytes": 550211584,
+      "working_set_trims": 0,
+      "seconds": 5.359,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralAddressSpec",
+      "source_sha256": "da0ea3b4c51970598f678b8870e642eab67726ff14463fe9334cf79d46fab69b",
+      "object_sha256": "018d06b5f5aee8d99ccffc8efab42c721cadf6a59f39c96e39051ba0b6a18bf5",
+      "object_bytes": 28104,
+      "peak_resident_bytes": 279044096,
+      "working_set_trims": 0,
+      "seconds": 1.687,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralAddressCore",
+      "source_sha256": "97fd93f326f10a7b6dff35f2913fb3c8ecc30b927f295e7b5542845b0516ef32",
+      "object_sha256": "23ff7cea01122e2fba6bb3ddfa96bd35d06537224ea3cca672a101e371a2f963",
+      "object_bytes": 758480,
+      "peak_resident_bytes": 746999808,
+      "working_set_trims": 0,
+      "seconds": 19.312,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralAddress",
+      "source_sha256": "7395642b805047e012bd4e00eb6f3b50330ab3abd7271388994dc42c4ae15c66",
+      "object_sha256": "87765c6bfd664ae7d68a9a455723ced9f9e04fb471f28f7373557ff9d4de8640",
+      "object_bytes": 113504,
+      "peak_resident_bytes": 467628032,
+      "working_set_trims": 0,
+      "seconds": 2.047,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralFinalSpec",
+      "source_sha256": "b1dc82d7b863028a4f68d1460692ccbdc79fae9d9878d3b7056a8a682c7f2626",
+      "object_sha256": "6d3a0dcd4cd98e97eaf08135889aeb85144e45c01753db73042b3844460e571b",
+      "object_bytes": 34448,
+      "peak_resident_bytes": 280084480,
+      "working_set_trims": 0,
+      "seconds": 1.172,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralFinal",
+      "source_sha256": "8671ef907582769be320f01c7abc83eafe7d7d688dac9ee68210057c8f64dfbb",
+      "object_sha256": "e0ab3abc25b649f67d2b0d86812b3321cfcec9f5080f31dbec474e4d5cb9167d",
+      "object_bytes": 236632,
+      "peak_resident_bytes": 390041600,
+      "working_set_trims": 0,
+      "seconds": 83.266,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralQuartetSpec",
+      "source_sha256": "662d435e65524162ce8d06c531f7b3d86523f20d02c187674a19a8dca8a2b539",
+      "object_sha256": "e0148be502a6ec00d5d5cd830d113be8e5379296f0a89a08f6ba4807934f52d9",
+      "object_bytes": 9280,
+      "peak_resident_bytes": 275025920,
+      "working_set_trims": 0,
+      "seconds": 1.375,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralQuartet",
+      "source_sha256": "21ccb5b6e1a4e1ae2dbda959344fa1b1cc3fef6400caf28100e4e0c58f4e4f47",
+      "object_sha256": "60875296859bf18ec52263ca9e27bad83b83ad81ab6ef74cb1eebd407730c4da",
+      "object_bytes": 205248,
+      "peak_resident_bytes": 473964544,
+      "working_set_trims": 0,
+      "seconds": 3.391,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralPanelSpec",
+      "source_sha256": "a7e3db91649eafe938a8e383bd95ec57088a9da7bd10329a73542bcd3dd7220c",
+      "object_sha256": "a58521629a3f0ae70f0ea56f47c4325ab04b4136d18dcfbaae5d7a01615c795f",
+      "object_bytes": 467720,
+      "peak_resident_bytes": 296919040,
+      "working_set_trims": 0,
+      "seconds": 1.203,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralPanel",
+      "source_sha256": "9acf58f0c202429ea9702c5fa783a919270fadc8a79eb4ea8b4c54698b0c1400",
+      "object_sha256": "ce0a29384b1958009f9206159df4729c45141b9d5d03e333d32a9773514410e6",
+      "object_bytes": 826320,
+      "peak_resident_bytes": 302542848,
+      "working_set_trims": 0,
+      "seconds": 2.516,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralPanelCountSpec",
+      "source_sha256": "47c1140f84b58c214b0b9a58621c9257f13c258d73ba5dcdfa278372f0cc6607",
+      "object_sha256": "db631f4abd0c27aa44eecd389fcab5ce87449c3e7c9d52e0ea31bdf59c2beb85",
+      "object_bytes": 250912,
+      "peak_resident_bytes": 291487744,
+      "working_set_trims": 0,
+      "seconds": 0.922,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralPanelCount",
+      "source_sha256": "3d7f3afb24f8095d3ec148c44578a6b2b52761970f533f9cd898b96777c65614",
+      "object_sha256": "50ef1c75f09ea6143ec463c26ba8c4bcf81fe7631488e2d448440db8d770bd23",
+      "object_bytes": 123744,
+      "peak_resident_bytes": 311943168,
+      "working_set_trims": 0,
+      "seconds": 1.766,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralDiagramSpec",
+      "source_sha256": "a299992f98fbf1361adc3767a3aa0ba4f310629bcd61855122ac3febdfcccc1e",
+      "object_sha256": "b4638c9784d99a586f9b9fbe077050f64474022e07e3a2deef2cfde8b5733464",
+      "object_bytes": 21192,
+      "peak_resident_bytes": 275648512,
+      "working_set_trims": 0,
+      "seconds": 0.828,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralDiagram",
+      "source_sha256": "dac2f193df83d36ec43bf87be39ba32ce6cf8add6b700d9921fca51a337646ec",
+      "object_sha256": "87cc4485bcc05ea007e4edca8686ba3d56f600bdffa4d793a00b36265775ef4e",
+      "object_bytes": 560304,
+      "peak_resident_bytes": 294748160,
+      "working_set_trims": 0,
+      "seconds": 1.454,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralDiagramDataSpec",
+      "source_sha256": "479b277220ce3df9346b5e9863bbcf91d741f6a31361fac9697dd78e9bc41504",
+      "object_sha256": "21d116c977cb8146f16450accf003c2491a209fc523bb194692adbf62cb9f65c",
+      "object_bytes": 149928,
+      "peak_resident_bytes": 283275264,
+      "working_set_trims": 0,
+      "seconds": 1.25,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralDiagramData",
+      "source_sha256": "ab53a48e8508ec7be33d349b6fd8ae59406ded066f6abf0b592935d78623cbcd",
+      "object_sha256": "7ef4e8853842ce63cd58824e6ad03aa256074e6520fad7fe61866eae9866eb27",
+      "object_bytes": 752080,
+      "peak_resident_bytes": 491704320,
+      "working_set_trims": 0,
+      "seconds": 4.031,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralSpec",
+      "source_sha256": "b7cff28080011644013db6d6e19b98a7754aad58adc1ddd883e07ef56527f122",
+      "object_sha256": "cb5ec1dfcd5f85c7e137e1ff4e65bccf124b9e175c369ae3f9184f90b89fae80",
+      "object_bytes": 9072,
+      "peak_resident_bytes": 274595840,
+      "working_set_trims": 0,
+      "seconds": 0.859,
+      "warnings": []
+    },
+    {
+      "module": "DoctoralAssembly",
+      "source_sha256": "c663e6dd8b8b539f15e943e8cbbfc7e1117f0ab370ba18334798ec3a3dace0fd",
+      "object_sha256": "10ad8a9e22afe900e50f5edb522dc501d1134963bcc5b56ad24c0bd480789720",
+      "object_bytes": 12416,
+      "peak_resident_bytes": 463593472,
+      "working_set_trims": 0,
+      "seconds": 1.532,
+      "warnings": []
+    },
+    {
+      "module": "LateLPair",
+      "source_sha256": "1fc4877870ba94f920f12c0b315f1075017dc1b10b95e919fc77a3cea2dc5423",
+      "object_sha256": "01b3575aae9c4aaeadf084da69d83694c8fcf6515e302adc1fb1e5f13b6845e6",
+      "object_bytes": 1390384,
+      "peak_resident_bytes": 801366016,
+      "working_set_trims": 47,
+      "seconds": 104.969,
+      "warnings": []
+    },
+    {
+      "module": "WeakStart",
+      "source_sha256": "555a9a8cbf8c92b5bb6d5a529284cc570acddf56406e17883c2b0ef633be053d",
+      "object_sha256": "8fefa27267b3452e9a53ec13da148e7bc2911104e631b3079852b4a52d1075d1",
+      "object_bytes": 333104,
+      "peak_resident_bytes": 482721792,
+      "working_set_trims": 0,
+      "seconds": 3.266,
+      "warnings": []
+    },
+    {
+      "module": "ReverseProfile",
+      "source_sha256": "5e97d167764d850cfd1801fc47f73c9e91fe6dcd68ab79a7be313de8249c9358",
+      "object_sha256": "aa8257bd4d64cc93b62e6fbf19e8bba3cff4ab1a48a9a099b8068bfe02243745",
+      "object_bytes": 269168,
+      "peak_resident_bytes": 479940608,
+      "working_set_trims": 0,
+      "seconds": 3.531,
+      "warnings": []
+    },
+    {
+      "module": "ArbitraryPrefix",
+      "source_sha256": "c116ecefc712c4765b80245cee4371eb75b988bf8be4beb92389fef0e0dbf4a3",
+      "object_sha256": "27539cc848c9b95e3f89088a7a6cf4ee026c8b69840c8473084513e20f77f41b",
+      "object_bytes": 901760,
+      "peak_resident_bytes": 518012928,
+      "working_set_trims": 0,
+      "seconds": 6.406,
+      "warnings": []
+    },
+    {
+      "module": "RetainedData",
+      "source_sha256": "8e81bab723153c3444b5585f4339a67ccb5a2403439850ca565f73e4eb20ec5d",
+      "object_sha256": "e9c1057f9946d76010bb1a213983bcaf42dc54208431e0dff249a531459170f7",
+      "object_bytes": 53112,
+      "peak_resident_bytes": 466481152,
+      "working_set_trims": 0,
+      "seconds": 2.266,
+      "warnings": []
+    },
+    {
+      "module": "ReaderSpec",
+      "source_sha256": "66cc66cd9b09be09a7c9806fff51237669f09b5af6a65219c52b9b9ec03f018b",
+      "object_sha256": "45d5274ae82704094aac83874d129f1af6ca2120cea0f6f184604afeea78f82c",
+      "object_bytes": 19768,
+      "peak_resident_bytes": 277958656,
+      "working_set_trims": 0,
+      "seconds": 1.782,
+      "warnings": []
+    },
+    {
+      "module": "ReaderChecks",
+      "source_sha256": "6fb28a6d4fe1e99f6dbc0778d297d19498af9779d4c984b2fc0836724175e991",
+      "object_sha256": "4c08f9d4269bb379ad7279d2abead11f22eb0b011372283c56c5adc5dd0c7cff",
+      "object_bytes": 3048,
+      "peak_resident_bytes": 467718144,
+      "working_set_trims": 0,
+      "seconds": 2.766,
+      "warnings": []
+    }
+  ],
+  "type_and_axiom_checks": {
+    "Panini.Project3.ExtensionAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.history": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.editorial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.sourceAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.figureAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.sourceLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.finals": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.sourceQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.sourceOrder": [
+      "propext"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.features": [
+      "propext"
+    ],
+    "Panini.Project3.DoctoralPanel.checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.Counts.patel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.correspondence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.clarification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.registered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.planetBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.LateLPair.source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.LateLPair.figure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.reviewWeakSource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.reviewWeakFigure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.reverseWitnessTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.reverseOmissionsTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.source": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumEndings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumEndings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.fits_iff_of_retained_data": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.reviewFits_iff_of_retained_data": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "finished_utc": "2026-12-06T17:53:40.747258+00:00",
+  "reader_statements": "Both independent central statement examples and all 43 annotated theorem examples were accepted."
+}

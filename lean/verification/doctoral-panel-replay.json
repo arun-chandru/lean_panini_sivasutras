@@ -1,0 +1,93 @@
+{
+  "panel": {
+    "counts_by_mask": [
+      {
+        "edition": "editorial",
+        "mask_to_surviving_orders": {
+          "0": 24,
+          "1": 6,
+          "10": 2,
+          "11": 1,
+          "12": 2,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "2": 6,
+          "3": 2,
+          "4": 6,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 6,
+          "9": 2
+        }
+      },
+      {
+        "edition": "printed",
+        "mask_to_surviving_orders": {
+          "0": 24,
+          "1": 6,
+          "10": 2,
+          "11": 1,
+          "12": 2,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "2": 6,
+          "3": 2,
+          "4": 6,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 6,
+          "9": 2
+        }
+      }
+    ],
+    "forms": [
+      "cayanam",
+      "lavanam",
+      "cāyakaḥ",
+      "lāvakaḥ"
+    ],
+    "literary_normalized_surfaces": [
+      "tedya",
+      "ubhāvapi"
+    ],
+    "mutations_detected": [
+      "swap e/o assignments",
+      "erase length",
+      "erase internal boundary",
+      "erase discontinuity"
+    ],
+    "order_counts_by_number_of_diagnostic_observations": [
+      24,
+      6,
+      2,
+      1,
+      1
+    ],
+    "windows_tested_across_both_editions_and_24_orders": 346752
+  },
+  "sources": {
+    "kasika_sha256": "e78965557a6fad30157832af2533bae6e4219ac6a7b22d00dab834528a9ff353",
+    "kasika_windows": [
+      "6.1.78",
+      "6.1.109"
+    ],
+    "literary_bytes_verified": {
+      "bhg4c04u.htm": "97b0e3e67fd004f0fc3f798f739986e622d0e6fec529f9a2c51855731fb0edcc",
+      "bhg4c13u.htm": "7703adf5d41caf9bb63910f391a227d14e1f41262f48381ffb4cbfa3251402a2"
+    },
+    "rule_index_sha256": "70adcbc73070aa8948f04544952f31c60f27386a9075f7119ac4326a25849d44",
+    "sutras_checked": [
+      "1.1.50",
+      "1.3.10",
+      "6.1.109",
+      "6.1.125",
+      "6.1.77",
+      "6.1.78",
+      "8.3.19"
+    ]
+  }
+}

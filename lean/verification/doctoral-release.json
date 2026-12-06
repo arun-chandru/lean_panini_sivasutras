@@ -1,0 +1,369 @@
+{
+  "axioms": {
+    "Panini.Project3.AllMarkers.editorial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.figureLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.figureQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.finals": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.history": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.sourceAddresses": [
+      "propext"
+    ],
+    "Panini.Project3.AllMarkers.sourceLength": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.AllMarkers.sourceQuartet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.clarification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.correspondence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.planetBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralDiagram.registered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.Counts.patel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.editorialSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.features": [
+      "propext"
+    ],
+    "Panini.Project3.DoctoralPanel.printedCases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedIdentification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedLiterary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.printedSchedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Panini.Project3.DoctoralPanel.sourceOrder": [
+      "propext"
+    ],
+    "Panini.Project3.ExtensionAssembly.publication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkers": {
+    "con-leche": {
+      "exit": 0,
+      "output": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: accepted 3768 declarations (--verified)\n"
+    },
+    "con-ron": {
+      "exit": 0,
+      "output": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: accepted 3768 declarations (--verified)\n"
+    },
+    "lean4lean": {
+      "exit": 0,
+      "output": "[anonymous]:thmDecl Panini.Project3.NamedInitialControls.historicalStarts: lean4lean took 2456\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.aT_haSh_printed: lean4lean took 1466\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.jhaL_shaL_printed: lean4lean took 1514\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.iN_haSh_printed: lean4lean took 1444\n[anonymous]:thmDecl _private.HistoricalEnds.0.Panini.Project3.Edition.printed_cert: lean4lean took 1631\n[anonymous]:thmDecl Panini.Project3.Edition.printed_spans: lean4lean took 1466\n[anonymous]:thmDecl Panini.Project3.NamedInitial.printedWitness: lean4lean took 1369\n[anonymous]:thmDecl Panini.Project3.NamedInitial.editorialWitness: lean4lean took 1401\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.jhaL_shaL_editorial: lean4lean took 1545\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.aT_haSh_editorial: lean4lean took 1476\n[anonymous]:thmDecl _private.Repair.0.Panini.Project3.RepairProof.iN_haSh_editorial: lean4lean took 1523\n[anonymous]:thmDecl _private.HistoricalEnds.0.Panini.Project3.Edition.editorial_cert: lean4lean took 1590\n[anonymous]:thmDecl Panini.Project3.Edition.editorial_spans: lean4lean took 1416\n[anonymous]:thmDecl Panini.Project3.Edition.sourceAgreement: lean4lean took 1468\n[anonymous]:thmDecl _private.DoctoralAddressCore.0.Panini.Project3.AllMarkers.fiveCert: lean4lean took 1188\n[anonymous]:thmDecl Panini.Project3.AllMarkers.sourceWitness: lean4lean took 1529\n[anonymous]:thmDecl _private.DoctoralFinal.0.Panini.Project3.AllMarkers.sourceRows: lean4lean took 5279\n[anonymous]:thmDecl Panini.Project3.AllMarkers.figureWitness: lean4lean took 1468\n[anonymous]:thmDecl _private.DoctoralFinal.0.Panini.Project3.AllMarkers.figureRows: lean4lean took 4866\n[anonymous]:thmDecl Panini.Project3.AllMarkers.figureLoss: lean4lean took 1634\n[anonymous]:thmDecl Panini.Project3.AllMarkers.mixedSourceWitness: lean4lean took 1582\n[anonymous]:thmDecl Panini.Project3.AllMarkers.sourceLoss: lean4lean took 1605\n[anonymous]:thmDecl Panini.Project3.AllMarkers.history: lean4lean took 2199\nchecked 3769 declarations\n"
+    },
+    "leanchecker": {
+      "exit": 0,
+      "output": ""
+    },
+    "leanchecker-paranoid": {
+      "exit": 0,
+      "output": ""
+    },
+    "nanoda_bin": {
+      "exit": 0,
+      "output": ""
+    }
+  },
+  "cold_lake": {
+    "exit": 0,
+    "objects": {
+      "Assembly": "38162a49f0f97202412ec1deb3cbdf0ca91332553ab2f49ed83b823eefa1fe88",
+      "CompanionCapacity": "1485f8cd1e21b1185b3f7e200758b155cac4fdc01467376f54b4692d52bbce11",
+      "CompanionCost": "bc7327db4ce38c40984b81357a418b4e32980737875c6085c67b23def131a642",
+      "CompanionGeometry": "ddaacee791fed4d8e528dc7a7c497b0ede1133fa48e1383ed89d11c5582f51b5",
+      "CompanionUpper": "4cc5133de320675c5a872a4b96ba3a18402808460648533c7fdb1a99606515b9",
+      "DoctoralAddress": "a32cc6ed820e3b79c971b73fcd8cba5cea8ebcb8ab3ea6ba176a59be051f8882",
+      "DoctoralAddressCore": "78da76add40bee576a88fe253bad4ba791159611c6aade11050be52e0287013b",
+      "DoctoralAddressSpec": "fd9a6249e14d733fbe2c47153d47ed8daeb1dc62d17e084f8809394403856aa7",
+      "DoctoralAssembly": "c62965596127ddc793341174ebee30883ac114a0b10fff2dcb6cd68af1d6aa29",
+      "DoctoralDiagram": "f7edb9b3fdcb1821371b9da5d30c1366560c95d274ff5c3ed421a4425811e1af",
+      "DoctoralDiagramData": "e04af7b167dde97159db6e8a2d1d7d3efd9a6804a76c87c2eb170d470ba32e7c",
+      "DoctoralDiagramDataSpec": "d32f1a51d198915356a51d8690f6c0a210dd4ac343fb84e3f3977abdeda223de",
+      "DoctoralDiagramSpec": "29b69b827a1a6d735b42f26405a8e6087104e52720b54c4bafcdc73cb91dc8ce",
+      "DoctoralFinal": "0dd99d10c421b26ba37ccdd96cddb57bdb25a1877d6e3fe868d6b0e1e351a093",
+      "DoctoralFinalSpec": "34ce85d7606c21e07fb05c6b8cc025df355434b340623f4d5ba068690ae6c5df",
+      "DoctoralMarker": "903db0d9e9c37cd96941496ba7489b28c8e852f22baa92da0afae13505a81dd1",
+      "DoctoralMarkerReadback": "10645df0863b17f8c8190256e5229ae9dee9b631c717294e0dbbb5ad9f3f412c",
+      "DoctoralMarkerSpec": "01963bcf54f70b93b8763b88e453a2d85b57a662fa3e29787f7f2c8cd94ed738",
+      "DoctoralPanel": "4636398a8a1abbb2ca0acdf951f3da421fabf13ac6f3d34ffae28d39c1bcf344",
+      "DoctoralPanelCount": "76c8f08dc9f24f4dbcdb01d3f61417dfaa07bf9ce429ac42b4301843c7865f04",
+      "DoctoralPanelCountSpec": "bd24e6f1a2b71aa1e8504b9b8ed24d7bab6356ba6870932fa6440903b335eb36",
+      "DoctoralPanelSpec": "dfacd119583e57f43f0d41161257ee267ed9d5fcd84f2a9a7b7422f638da58f7",
+      "DoctoralQuartet": "40e489df270fe7d8987cbf54cc1b7c5463383b559b5b1f60c91f6b2f7f9b65ad",
+      "DoctoralQuartetSpec": "c722b9fb4d275cf4ec606186579e348ed58bbeeff174aefe389cfd23f2752e30",
+      "DoctoralSpec": "84c9d8919af4c11426291ccc00395dfaf5ed3d364bbaadae1c7a929017cbdb7a",
+      "Edition": "fddcb479b7e01aa89ec52ad5d3d8efd9969df0fb6a60ecdfd6d7216d256d5ce5",
+      "EditionProofs": "f4c9eebe3dbed5dacbad1d9d1ef0690843f7206ff513cc28d063383afdc88edb",
+      "ExtensionAssembly": "da9a690458328657d20c1e5bc1e18d60a80328fce0692b66d1c036082b0cae55",
+      "ExtensionSpec": "2abe78509dfca2621162eff6a7317a2c5ddc9944d27f2891b44ee253a7327133",
+      "HistoricalEnds": "e4b8e78c6bebd1f39fccdea58785746eb7a2cc434253a761c01e29447e2e1b24",
+      "IntervalObstruction": "61ae38053f784b0a9541949ee1f89227d5a441f3e39787e1d2c1c74513351f28",
+      "NamedInitial": "47d0de1c5abdabcbff922536cbbfc3d94e552e8f00b21a2fcad523a9394a72ac",
+      "NamedInitialControls": "a3c904b4ad0183d4496759128ac696ecf62adaad159f33fcba3cef54ba277edf",
+      "NamedInitialGeometry": "88029ff1c93c683580d336a4dea5e2e0d351043357bdef2b43fd1669d3911e72",
+      "NamedInitialSpec": "a1ab1c3c13e3f1292660c716728d0d9d6ef6b708226c416538357ebf87eda012",
+      "NamedInitialWitness": "cefedce4c4393e3c3b95d36c08f7732da3db63158acd5ab3c2b3ffdfe67276b2",
+      "NamedMarker": "b8079b66e4524c583b94cb1e8a6b983b3f364f8aa020d595116d60e868d4f332",
+      "NamedMarkerSpec": "bc9211f9713c4eb64d735f72725b94ec32c5994827008a10ffbd64aa8519b6bb",
+      "Repair": "62bb1d38394687855899943c97af827940e7a14f4b04657d071619e73df1cc0e",
+      "RepairData": "e6473dda72b8c825a0fb213dd638db6b633af608965a291a9e59b89438e87f5d",
+      "Rule8237": "fa36748e3ec99f731179db69cf215ffc855c9bb6ee465631064f76f1d9d873aa",
+      "Rule8237Spec": "0eaa985421076ae2f29a1dbf76e7979525ec3ba802c2b5f4355c9aec5b8db8db",
+      "SanskritFive": "38dd690e2e8e260e7dc299bbcf4a5de4d6358ed6bd102449cfb50d954ead4449",
+      "SetDiagram": "993dbfe256bcd178ee3d253824bd3a7c4b667982685ad3aa90614ddb7ee345f1",
+      "SetDiagramSpec": "fe6dabeed56c387be44c56d6cc183cf5936fdf297254dd408b51da4ba376d00d",
+      "Spec": "3fc3a9229a986b0990dc47bed601bd993deb9e96edcac35fe4a8bda5d06d0ea8",
+      "Stock": "61a94f37a9cf50903e34143ecaa7801ccf9d1e4ffc3071b7f858838cb8e51911",
+      "StockBase": "90f6f7a9907b5f851c68484d0a8ab1eaa1ebd9299404cf281245bdcc7b054193",
+      "ThreeClassChoice": "316506b97ecc66fb243175d552696658713c4982226ba28d754bf270dbb9cca6",
+      "ThreeClassChoiceSpec": "2a364a9ccf889b925e9d633029b3e5e56029dbd5276376fc822e6c40506d16a0",
+      "ThreeClassMinimal": "1505c94c382279be5f96c9a2452e3261ce49c4fb60405db376384febb47e152c",
+      "ThreeClassMinimalSpec": "1cdd02f044d040f668e63b943f079c6fea43533013a4f5b95836f898a4ed70c7",
+      "ThreeClassProof": "6cef8421e678a1ceda8e404b7479a6f95ad800d01881c3875ee035eabf4dc282",
+      "ThreeClassSpec": "f8df59b8d64c45f6c29fe6ea11d7c4c1d94479d9103cffd29047eec499eb2de1"
+    }
+  },
+  "comparator": {
+    "equivalent": {
+      "challenge": "4ab2d82c3e27e3420faa47305b8dc5ae702f1348092dbe4b68bb81b7b6972cab",
+      "exit": 0,
+      "output": "Running Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\n"
+    },
+    "frozen": {
+      "challenge": "7a24eb3508bffcd7ea3e25f21e80dc49e9c9823ddc6fcc4d98f56cec3ee52f47",
+      "exit": 0,
+      "output": "Running Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\n"
+    },
+    "missing_name": {
+      "challenge": "6b50a62c85c762442336c94b3513bc55586e443d510797822d2aa789537e20b5",
+      "exit": 1,
+      "output": "error: Const not found in challenge: 'Panini.Project3.AllMarkers.sourceLength'\n"
+    },
+    "spurious_premise": {
+      "challenge": "1da39200f9f29acf1104c83ad806c1d0123c65abfaaf54ea9dc0fafde86cd183",
+      "exit": 1,
+      "output": "error: Challenge and solution theorem statement do not match: 'Panini.Project3.AllMarkers.sourceLength'\n"
+    },
+    "statement_only": {
+      "exit": 1,
+      "output": "error: Illegal axiom detected: 'sorryAx'\n"
+    },
+    "weakened": {
+      "challenge": "78b5b304688d0f2d3e173b8c22753a404ba1cd4c2f67ebaba41ac8c6b4b55637",
+      "exit": 1,
+      "output": "error: Challenge and solution theorem statement do not match: 'Panini.Project3.AllMarkers.sourceLength'\n"
+    },
+    "wrong_edition": {
+      "challenge": "bce8a1ec474d646b95747167077f288cfabac47f9a33f80eceac7e07bee84678",
+      "exit": 1,
+      "output": "error: Challenge and solution theorem statement do not match: 'Panini.Project3.AllMarkers.sourceLength'\n"
+    }
+  },
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "spec_only_replay": {
+    "bytes": 6842895,
+    "sha256": "7a24eb3508bffcd7ea3e25f21e80dc49e9c9823ddc6fcc4d98f56cec3ee52f47"
+  },
+  "success": true,
+  "targets": [
+    "Panini.Project3.ExtensionAssembly.publication",
+    "Panini.Project3.AllMarkers.history",
+    "Panini.Project3.AllMarkers.editorial",
+    "Panini.Project3.AllMarkers.printed",
+    "Panini.Project3.AllMarkers.sourceAddresses",
+    "Panini.Project3.AllMarkers.figureAddresses",
+    "Panini.Project3.AllMarkers.sourceLength",
+    "Panini.Project3.AllMarkers.figureLength",
+    "Panini.Project3.AllMarkers.mixed",
+    "Panini.Project3.AllMarkers.finals",
+    "Panini.Project3.AllMarkers.sourceQuartet",
+    "Panini.Project3.AllMarkers.figureQuartet",
+    "Panini.Project3.DoctoralPanel.sourceOrder",
+    "Panini.Project3.DoctoralPanel.editorialSchedule",
+    "Panini.Project3.DoctoralPanel.printedSchedule",
+    "Panini.Project3.DoctoralPanel.editorialCases",
+    "Panini.Project3.DoctoralPanel.printedCases",
+    "Panini.Project3.DoctoralPanel.editorialLiterary",
+    "Panini.Project3.DoctoralPanel.printedLiterary",
+    "Panini.Project3.DoctoralPanel.editorialIdentification",
+    "Panini.Project3.DoctoralPanel.printedIdentification",
+    "Panini.Project3.DoctoralPanel.features",
+    "Panini.Project3.DoctoralPanel.checked",
+    "Panini.Project3.DoctoralPanel.Counts.patel",
+    "Panini.Project3.DoctoralDiagram.correspondence",
+    "Panini.Project3.DoctoralDiagram.clarification",
+    "Panini.Project3.DoctoralDiagram.registered",
+    "Panini.Project3.DoctoralDiagram.planetBudget",
+    "Panini.Project3.DoctoralAssembly.publication"
+  ],
+  "tools": {
+    "con-leche": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+    "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+    "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+    "leanchecker-paranoid": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+    "leanexport": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5",
+    "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+  },
+  "scope": "Historical 29-target audit. The original compiler, build-object identities, outcomes and export content identities are preserved. Source-only replay of the public edition is recorded separately. The historical Spec.lean checksum predates two documentation comment edits. See evidence/public-source-correspondence.json.",
+  "exports": {
+    "export": {
+      "bytes": 25085287,
+      "sha256": "c4aa319e4a946d0bad06e76623d0d09ee766d53e4ae3f91482f055a0b288813c"
+    },
+    "challenge": {
+      "bytes": 6842895,
+      "sha256": "7a24eb3508bffcd7ea3e25f21e80dc49e9c9823ddc6fcc4d98f56cec3ee52f47"
+    }
+  },
+  "sandbox": {
+    "used_default": true,
+    "bwrap_sha256": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c"
+  },
+  "historical_source_sha256": {
+    "Assembly.lean": "4132f9a9c5d0a26c94aca332f4c9de965de586aff1fdd2820b55a034bc027ca6",
+    "CompanionCapacity.lean": "451104f2dd96b798db27fa2b67c48bf9ec02d32f5bcefe20ff15491f4f9c8773",
+    "CompanionCost.lean": "a637074c06f878567f724a6e7d5267b9e2877bd5b0c809ddb2d104e7af65a892",
+    "CompanionGeometry.lean": "9a6717fb06e27bf5eb2ffd712df6a9d8cba26a0f914bb1ad4307c68458e93def",
+    "CompanionUpper.lean": "c87032a98c2871cfdacf5902008a3cc736657a83ff73fe23ebe58f20207a346d",
+    "DoctoralAddress.lean": "7395642b805047e012bd4e00eb6f3b50330ab3abd7271388994dc42c4ae15c66",
+    "DoctoralAddressCore.lean": "97fd93f326f10a7b6dff35f2913fb3c8ecc30b927f295e7b5542845b0516ef32",
+    "DoctoralAddressSpec.lean": "da0ea3b4c51970598f678b8870e642eab67726ff14463fe9334cf79d46fab69b",
+    "DoctoralAssembly.lean": "c663e6dd8b8b539f15e943e8cbbfc7e1117f0ab370ba18334798ec3a3dace0fd",
+    "DoctoralDiagram.lean": "dac2f193df83d36ec43bf87be39ba32ce6cf8add6b700d9921fca51a337646ec",
+    "DoctoralDiagramData.lean": "ab53a48e8508ec7be33d349b6fd8ae59406ded066f6abf0b592935d78623cbcd",
+    "DoctoralDiagramDataSpec.lean": "479b277220ce3df9346b5e9863bbcf91d741f6a31361fac9697dd78e9bc41504",
+    "DoctoralDiagramSpec.lean": "a299992f98fbf1361adc3767a3aa0ba4f310629bcd61855122ac3febdfcccc1e",
+    "DoctoralFinal.lean": "8671ef907582769be320f01c7abc83eafe7d7d688dac9ee68210057c8f64dfbb",
+    "DoctoralFinalSpec.lean": "b1dc82d7b863028a4f68d1460692ccbdc79fae9d9878d3b7056a8a682c7f2626",
+    "DoctoralMarker.lean": "cd8dc13addb41d1fde2d3b57633240b35b9c1dd39c8abed316617a6d101573cb",
+    "DoctoralMarkerReadback.lean": "bc330a966566e5c58c97d6b2c3edee4dee35f5460e40d20c6eb7bbeb781a4ff8",
+    "DoctoralMarkerSpec.lean": "0a3de8277a051ef37491631a0a5579167a149b7e6ae50daf08251efda05af8b5",
+    "DoctoralPanel.lean": "9acf58f0c202429ea9702c5fa783a919270fadc8a79eb4ea8b4c54698b0c1400",
+    "DoctoralPanelCount.lean": "3d7f3afb24f8095d3ec148c44578a6b2b52761970f533f9cd898b96777c65614",
+    "DoctoralPanelCountSpec.lean": "47c1140f84b58c214b0b9a58621c9257f13c258d73ba5dcdfa278372f0cc6607",
+    "DoctoralPanelSpec.lean": "a7e3db91649eafe938a8e383bd95ec57088a9da7bd10329a73542bcd3dd7220c",
+    "DoctoralQuartet.lean": "21ccb5b6e1a4e1ae2dbda959344fa1b1cc3fef6400caf28100e4e0c58f4e4f47",
+    "DoctoralQuartetSpec.lean": "662d435e65524162ce8d06c531f7b3d86523f20d02c187674a19a8dca8a2b539",
+    "DoctoralSpec.lean": "b7cff28080011644013db6d6e19b98a7754aad58adc1ddd883e07ef56527f122",
+    "Edition.lean": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578",
+    "EditionProofs.lean": "bb63c7898714032923b287b2d19226f9e57a1ea657284610c1dfe387cb30cdfa",
+    "ExtensionAssembly.lean": "f60915fe317aca812891e3c30faca6a210fabd8b136e87b3c271407f06d24f16",
+    "ExtensionSpec.lean": "86f6e9dfc1396892a70471661023a46a2d70f05b38c15685b068659f34b34ee9",
+    "HistoricalEnds.lean": "80c62c698da15d705ec2f37c44cdd15e6db0e3574fac089ee8eb6b279b9dce8c",
+    "IntervalObstruction.lean": "ddfe37cedf1a1c7001946bfbaad10a9e65cad9c6058f8e0306136a24f64c5a02",
+    "NamedInitial.lean": "8a75a8e52221a1e24f1e5adb589b1e2becc5aa11b1966c8a246b7b779ce86fb8",
+    "NamedInitialControls.lean": "545dc418fbb418f0f543776490b94351185fbfab4e26a701d87a569f38f45ef7",
+    "NamedInitialGeometry.lean": "9da48a609d7f300ef27cc24240c730661f5a8a31b656f1b5a6ae32d0edf10672",
+    "NamedInitialSpec.lean": "c5f1ffe35eaaf79f7e27be6e4b6d908c2ac41bf7539cfab6f42de206bee322da",
+    "NamedInitialWitness.lean": "e6aa9d20baad91ae1a1fb9928f772c7aab1856e95da8bbcde6839f0aab9ebddd",
+    "NamedMarker.lean": "20b38c0d5390043d557d9c16a7bee9714ce50b975655532515898e9b8d6149c9",
+    "NamedMarkerSpec.lean": "fe02addbbf0c51eb81bad25920b81f042480944d7d366e6ec30fd25761345781",
+    "Repair.lean": "2fce03f61606c806754adb494bd13718d8d83da825759b3b66d9f58fb639fbb7",
+    "RepairData.lean": "3260e4bbf36d4c74aedac5e1a6824125ed2bd7d538aa63886d9d99b580e508b9",
+    "Rule8237.lean": "518b6e14dafaf12b5e66b012ef5b9571c39aeeb7f609de401cf365b5c9c0f118",
+    "Rule8237Spec.lean": "855c1a2e871e5be506d5c8ef857e2522439e3c4c369b0adff34842fb3c7658a3",
+    "SanskritFive.lean": "03442705811be2970dabdf0119fa8eca8935adde573a4ec2bc736f25ba00796e",
+    "SetDiagram.lean": "3835593455e6c84c8b5ab8d16c8728bb3020e6a25fe96f143a95fb7b525806cd",
+    "SetDiagramSpec.lean": "830da5ce2421d8086a8d36bfbffd75c3b2b11961c29b231fb2aa3749c7aa2521",
+    "Spec.lean": "3151419c95cc9c8e70a264d1134755fa57d4ef83df6f84597169c9a589e28560",
+    "Stock.lean": "0186556279f45033d3fe946409e2aa4a2d8e37b87604221dd343ac90b4b103a5",
+    "StockBase.lean": "0089fe237c7146f57fcf5a6bf85178c9485b2d70507296f74128c824566bacaa",
+    "ThreeClassChoice.lean": "9077fd11f0f3da4fb9ee31469078f3e5818525b0a091a15c4623d3cb2d103b16",
+    "ThreeClassChoiceSpec.lean": "425fea899546a1641ed9e697a2b848a9cf67569bd77c28144d8c9204ab47e150",
+    "ThreeClassMinimal.lean": "fbdadaa467f002d5c553fb2d833a30561fe07b45eda6ec655dc2ce9dff751562",
+    "ThreeClassMinimalSpec.lean": "9ccd88cf22e99dee475c92d70042b3599753dbbd7126f0efe4f56db4450b1480",
+    "ThreeClassProof.lean": "dd2a1b39a55330937693bd65f1b2d49e5e0aea858ed619dfe53c7975f2f1c090",
+    "ThreeClassSpec.lean": "3862d6e69ce7a167423a1bea95b8debf711141c7995588f2c65da12708044c7f",
+    "verification/challenge/DoctoralChallenge.lean": "5d6b098c2ab1ca7c60352582e8b2bc0e97b20593eeaf244b1586ee313f8ffa8d"
+  }
+}

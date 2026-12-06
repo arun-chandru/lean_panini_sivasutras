@@ -1,0 +1,686 @@
+{
+  "source_input_sha256": {
+    "sanskrit_sources.json": "bb0c6a076f1aa6b59067097de9f6349629a518e593475308be8bd82e8bbc74f3",
+    "sanskrit_concordance.csv": "d384e96d724113eacf0f6e0e4993a75660f3553de8158e9ff4cb298068826e78",
+    "printed-labels.tsv": "59ea5dd82ac1f2f9109691b7fb3837a05c6943274c657bd015fc4a98d732075c",
+    "printed-memberships.json": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b",
+    "sound-columns.tsv": "21869cc4b2b97a6acd645cf6fc5fc0df1889ecc5b15f8c0562569e6129694cf9"
+  },
+  "columns": 42,
+  "rows": 41,
+  "cells_per_matrix": 1722,
+  "end_boundaries_1_based_inclusive": [
+    [
+      "Ṇ",
+      3
+    ],
+    [
+      "K",
+      5
+    ],
+    [
+      "Ṅ",
+      7
+    ],
+    [
+      "C",
+      9
+    ],
+    [
+      "Ṭ",
+      13
+    ],
+    [
+      "Ṇ",
+      14
+    ],
+    [
+      "M",
+      19
+    ],
+    [
+      "Ñ",
+      21
+    ],
+    [
+      "Ṣ",
+      24
+    ],
+    [
+      "Ś",
+      29
+    ],
+    [
+      "V",
+      37
+    ],
+    [
+      "Y",
+      39
+    ],
+    [
+      "R",
+      42
+    ],
+    [
+      "L",
+      43
+    ]
+  ],
+  "historical_source_disagreements": [],
+  "historical_figure_disagreements": [
+    {
+      "key": "row18",
+      "sound": "ṅ",
+      "expected": true,
+      "decoded": false
+    }
+  ],
+  "witnesses": {
+    "source": {
+      "word": [
+        "a",
+        "i",
+        "u",
+        "ṛ",
+        "ḷ",
+        "e",
+        "o",
+        "ai",
+        "au",
+        "h",
+        "y",
+        "v",
+        "r",
+        "l",
+        "ñ",
+        "m",
+        "ṅ",
+        "ṇ",
+        "n",
+        "jh",
+        "bh",
+        "gh",
+        "ḍh",
+        "dh",
+        "j",
+        "b",
+        "g",
+        "ḍ",
+        "d",
+        "kh",
+        "ph",
+        "ch",
+        "ṭh",
+        "th",
+        "c",
+        "ṭ",
+        "t",
+        "k",
+        "p",
+        "ś",
+        "ṣ",
+        "s",
+        "s"
+      ],
+      "changed_cells": [
+        {
+          "key": "jhaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "raL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "vaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "shaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        }
+      ],
+      "all_41_spans_1_based_inclusive": {
+        "aK": [
+          1,
+          5
+        ],
+        "aC": [
+          1,
+          9
+        ],
+        "aT": [
+          1,
+          13
+        ],
+        "aNFirst": [
+          1,
+          3
+        ],
+        "aNSecond": [
+          1,
+          14
+        ],
+        "aM": [
+          1,
+          19
+        ],
+        "aL": [
+          1,
+          43
+        ],
+        "aSh": [
+          1,
+          29
+        ],
+        "iK": [
+          2,
+          5
+        ],
+        "iC": [
+          2,
+          9
+        ],
+        "iN": [
+          2,
+          14
+        ],
+        "uK": [
+          3,
+          5
+        ],
+        "eNg": [
+          6,
+          7
+        ],
+        "eC": [
+          6,
+          9
+        ],
+        "aiC": [
+          8,
+          9
+        ],
+        "khaY": [
+          30,
+          39
+        ],
+        "khaR": [
+          30,
+          42
+        ],
+        "row18": [
+          17,
+          19
+        ],
+        "caR": [
+          35,
+          42
+        ],
+        "chaV": [
+          32,
+          37
+        ],
+        "jaSh": [
+          25,
+          29
+        ],
+        "jhaY": [
+          20,
+          39
+        ],
+        "jhaR": [
+          20,
+          42
+        ],
+        "jhaL": [
+          20,
+          43
+        ],
+        "jhaSh": [
+          20,
+          29
+        ],
+        "jhaRetroS": [
+          20,
+          24
+        ],
+        "baSh": [
+          26,
+          29
+        ],
+        "row28": [
+          21,
+          24
+        ],
+        "maY": [
+          16,
+          39
+        ],
+        "yaPalN": [
+          11,
+          21
+        ],
+        "yaN": [
+          11,
+          14
+        ],
+        "yaM": [
+          11,
+          19
+        ],
+        "yaY": [
+          11,
+          39
+        ],
+        "yaR": [
+          11,
+          42
+        ],
+        "raL": [
+          13,
+          43
+        ],
+        "vaL": [
+          12,
+          43
+        ],
+        "vaSh": [
+          12,
+          29
+        ],
+        "shaR": [
+          40,
+          42
+        ],
+        "shaL": [
+          40,
+          43
+        ],
+        "haL": [
+          10,
+          43
+        ],
+        "haSh": [
+          10,
+          29
+        ]
+      }
+    },
+    "figure": {
+      "word": [
+        "a",
+        "i",
+        "u",
+        "ṛ",
+        "ḷ",
+        "e",
+        "o",
+        "ai",
+        "au",
+        "h",
+        "y",
+        "v",
+        "r",
+        "l",
+        "ñ",
+        "m",
+        "ṇ",
+        "ṅ",
+        "n",
+        "jh",
+        "bh",
+        "gh",
+        "ḍh",
+        "dh",
+        "j",
+        "b",
+        "g",
+        "ḍ",
+        "d",
+        "kh",
+        "ph",
+        "ch",
+        "ṭh",
+        "th",
+        "c",
+        "ṭ",
+        "t",
+        "k",
+        "p",
+        "ś",
+        "ṣ",
+        "s",
+        "s"
+      ],
+      "changed_cells": [
+        {
+          "key": "jhaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "raL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "vaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        },
+        {
+          "key": "shaL",
+          "sound": "h",
+          "expected": true,
+          "decoded": false
+        }
+      ],
+      "all_41_spans_1_based_inclusive": {
+        "aK": [
+          1,
+          5
+        ],
+        "aC": [
+          1,
+          9
+        ],
+        "aT": [
+          1,
+          13
+        ],
+        "aNFirst": [
+          1,
+          3
+        ],
+        "aNSecond": [
+          1,
+          14
+        ],
+        "aM": [
+          1,
+          19
+        ],
+        "aL": [
+          1,
+          43
+        ],
+        "aSh": [
+          1,
+          29
+        ],
+        "iK": [
+          2,
+          5
+        ],
+        "iC": [
+          2,
+          9
+        ],
+        "iN": [
+          2,
+          14
+        ],
+        "uK": [
+          3,
+          5
+        ],
+        "eNg": [
+          6,
+          7
+        ],
+        "eC": [
+          6,
+          9
+        ],
+        "aiC": [
+          8,
+          9
+        ],
+        "khaY": [
+          30,
+          39
+        ],
+        "khaR": [
+          30,
+          42
+        ],
+        "row18": [
+          17,
+          19
+        ],
+        "caR": [
+          35,
+          42
+        ],
+        "chaV": [
+          32,
+          37
+        ],
+        "jaSh": [
+          25,
+          29
+        ],
+        "jhaY": [
+          20,
+          39
+        ],
+        "jhaR": [
+          20,
+          42
+        ],
+        "jhaL": [
+          20,
+          43
+        ],
+        "jhaSh": [
+          20,
+          29
+        ],
+        "jhaRetroS": [
+          20,
+          24
+        ],
+        "baSh": [
+          26,
+          29
+        ],
+        "row28": [
+          21,
+          29
+        ],
+        "maY": [
+          16,
+          39
+        ],
+        "yaPalN": [
+          11,
+          21
+        ],
+        "yaN": [
+          11,
+          14
+        ],
+        "yaM": [
+          11,
+          19
+        ],
+        "yaY": [
+          11,
+          39
+        ],
+        "yaR": [
+          11,
+          42
+        ],
+        "raL": [
+          13,
+          43
+        ],
+        "vaL": [
+          12,
+          43
+        ],
+        "vaSh": [
+          12,
+          29
+        ],
+        "shaR": [
+          40,
+          42
+        ],
+        "shaL": [
+          40,
+          43
+        ],
+        "haL": [
+          10,
+          43
+        ],
+        "haSh": [
+          10,
+          29
+        ]
+      }
+    }
+  },
+  "minimum_size_of_hitting_set_for_necessary_obstructions": 4,
+  "mixed_witness_changed_cells": [
+    {
+      "key": "jhaL",
+      "sound": "h",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "row28",
+      "sound": "b",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "row28",
+      "sound": "d",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "row28",
+      "sound": "g",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "row28",
+      "sound": "j",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "row28",
+      "sound": "ḍ",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "raL",
+      "sound": "h",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "vaL",
+      "sound": "h",
+      "expected": true,
+      "decoded": false
+    },
+    {
+      "key": "shaL",
+      "sound": "h",
+      "expected": true,
+      "decoded": false
+    }
+  ],
+  "feasible_final_choices_by_profile": {
+    "source": [
+      "y",
+      "v",
+      "r",
+      "l",
+      "ñ",
+      "m",
+      "ṅ",
+      "ṇ",
+      "n",
+      "jh",
+      "bh",
+      "gh",
+      "ḍh",
+      "dh",
+      "j",
+      "b",
+      "g",
+      "ḍ",
+      "d",
+      "kh",
+      "ph",
+      "ch",
+      "ṭh",
+      "th",
+      "c",
+      "ṭ",
+      "t",
+      "k",
+      "p",
+      "ś",
+      "ṣ",
+      "s"
+    ],
+    "figure": [
+      "y",
+      "v",
+      "r",
+      "l",
+      "ñ",
+      "m",
+      "ṅ",
+      "ṇ",
+      "n",
+      "jh",
+      "bh",
+      "gh",
+      "ḍh",
+      "dh",
+      "j",
+      "b",
+      "g",
+      "ḍ",
+      "d",
+      "kh",
+      "ph",
+      "ch",
+      "ṭh",
+      "th",
+      "c",
+      "ṭ",
+      "t",
+      "k",
+      "p",
+      "ś",
+      "ṣ",
+      "s"
+    ]
+  }
+}
