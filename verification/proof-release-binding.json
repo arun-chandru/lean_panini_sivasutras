@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "finished_utc": "2026-12-06T17:54:22.530564+00:00",
+  "artifact": "supplement/Proof_Artifact.zip",
+  "artifact_sha256": "0dba7d965126e33f9eac174c00b15377cacd887b71d01c34e2ba17f900eb1bda",
+  "artifact_bytes": 243059,
+  "members": 114,
+  "directory_and_zip_members_identical": true,
+  "public_contents_sha256": "2d1271d398e0be4a2e689d4020fe5e44ea6861fd9fe17344dab898d7955ae197",
+  "proof_input_manifest_sha256": "11d657b6663c277dfa28675493610e0d161e946f31f2ff3bdeec3126b2d7e0fc",
+  "native_receipt_member": "evidence/native-source-replay.json",
+  "native_receipt_sha256": "38971440dd0ba5349a1e95c20f5cad9a9965372093b75c787b152dee0e95af5a",
+  "portable_resource_evidence_sha256": "799eaf78c2c0e4111a5bb2c580acd840268b8c5a4caccf2265edbb47b1927c5b",
+  "tested_input_members_identical": 68,
+  "fresh_modules": 61,
+  "registered_types_and_axiom_checks": 43,
+  "peak_module": "LateLPair",
+  "peak_child_resident_bytes": 801366016,
+  "original_61_module_source_identity": {
+    "identical_roots": 60,
+    "comments_only": [
+      "Spec.lean"
+    ]
+  },
+  "relative_source_extraction_note": "All published native input files, the 43-target register, the challenge and the native verifier matched the files extracted for the clean cold run byte for byte. Documentation, the native receipt and optional data tools were added alongside those unchanged inputs. The final ZIP was separately extracted and its full inventory checked.",
+  "identical_object_hashes_on_same_platform_to_prior_run": 60,
+  "archive_extraction_test": "Verified 113 distributed files.",
+  "external_underlying_configurations_rerun_in_this_source_replay": false
+}

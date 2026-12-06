@@ -1,0 +1,38 @@
+{
+  "checker": "con-leche",
+  "scope": "Complete twelve-statement export",
+  "started_utc": "2026-12-06T18:04:28.874449+00:00",
+  "finished_utc": "2026-12-06T18:04:57.774203+00:00",
+  "argv": [
+    "con-leche",
+    "--verified",
+    "--jobs=1",
+    "proof.ndjson"
+  ],
+  "public_input_sha256": "6398de1e1b346bdc8dc8e8d5c2e058bb77f313848b65fc6ce53030394379499d",
+  "binary_sha256": "5dc6d10f2608e217464b92fbcf823dbff3fc82f80f2610654da5d0b5f58e8538",
+  "verified_named_targets": [
+    "Panini.Project3.AllMarkers.reviewWeakSource",
+    "Panini.Project3.AllMarkers.reviewWeakFigure",
+    "Panini.Project3.AllMarkers.reverseWitnessTest",
+    "Panini.Project3.AllMarkers.reverseOmissionsTest",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.source",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figure",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumLength",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumLength",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.sourceMinimumEndings",
+    "Panini.Project3.AllMarkers.ArbitraryPrefix.figureMinimumEndings",
+    "Panini.Project3.AllMarkers.fits_iff_of_retained_data",
+    "Panini.Project3.AllMarkers.reviewFits_iff_of_retained_data"
+  ],
+  "result": {
+    "exit": 0,
+    "peak_resident_bytes": 779247616,
+    "resident_guard_triggered": false,
+    "working_set_trims": 2,
+    "seconds": 28.891
+  },
+  "accepted_declarations": 2379,
+  "output_sha256": "d2518f06cf66bbce4263556c3b259cfea18901e7ecd4764a728180866d6c5c07",
+  "profile": "Windows; one checker worker; 850 MiB observed resident guard with Windows working-set reclamation above 740 MiB."
+}

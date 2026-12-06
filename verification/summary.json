@@ -1,0 +1,58 @@
+{
+  "title": "Lean Formalisation of the Sound Classes in Pāṇini’s Śivasūtras",
+  "artifact_version": "1.0.0",
+  "manuscript": {
+    "pages": 150,
+    "pdf_sha256": "379b464085116c4aee2a4ff22a1b40b1c21cee45428b3e588195a0d7dd240a83",
+    "standalone_tex_sha256": "6210d3320299b6a48bbb2d1168c6d8f3cfe3c42828e65c6bf156226c8db55e6b",
+    "all_pages_compared": 150,
+    "references_checked": 68,
+    "citation_groups_in_manuscript": 112,
+    "first_citation_order_verified": true,
+    "groups_ascending_unique": true,
+    "bibliography_evidence": "References.tsv"
+  },
+  "native_lean": {
+    "toolchain": "4.36.0",
+    "fresh_modules": 61,
+    "registered_types_and_axiom_lists": 43,
+    "resumed_modules": 0,
+    "receipt": "../lean/evidence/native-source-replay.json"
+  },
+  "additional_proof_checks": {
+    "core_targets": 29,
+    "core_checker_configurations": 6,
+    "official_comparator_cases": 7,
+    "pair_classifications_checked_natively": 2,
+    "other_targets_with_exported_proofs": 12,
+    "twelve_target_accepted_configurations": 6,
+    "verification_companion": "../supplement/Proof_Artifact_Verification.zip",
+    "bounded_con_leche_repeat": "con-leche-replay.json"
+  },
+  "source_edition": {
+    "result": "PASS",
+    "sanskrit_readings": 41,
+    "sound_types": 42,
+    "bilingual_register_entries": 65,
+    "pinned_files_fetched_and_compared": 7,
+    "receipt": "sanskrit/public-source-replay.json"
+  },
+  "finite_search": {
+    "source_archive": "../supplement/Endpoint_Evidence.zip",
+    "recomputed_outputs": [
+      "verification/combinatorial-crosscheck.json",
+      "verification/extension-three-endpoints.json"
+    ],
+    "both_match_all_fields_except_run_timestamp": true,
+    "endpoint_orders": 113400,
+    "minimum_lengths": [
+      43,
+      61
+    ],
+    "three_class_core": [
+      "aŚ",
+      "jhaL",
+      "yaY"
+    ]
+  }
+}

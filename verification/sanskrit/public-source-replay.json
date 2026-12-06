@@ -1,0 +1,245 @@
+{
+  "checked_on_utc": "2026-12-06T17:49:20.186922+00:00",
+  "test_context": "The concordance and printed figure were verified from a fresh extraction of the public proof sources with a separate empty source cache. The register command below was repeated against the final standalone thesis TeX in a fresh directory with the released proof archive and a second empty cache. Its timestamps identify that run. The independent Patel panel replay is recorded separately.",
+  "python": "3.12.14",
+  "pdfplumber": "0.11.9",
+  "pdfminer_six": "20251230",
+  "platform": "Windows",
+  "commands": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "lean/sources/replay_sanskrit.py",
+        "--source-dir",
+        "../sanskrit-source-cache",
+        "--fetch"
+      ],
+      "exit_code": 0,
+      "stdout": [
+        "41 readings; 12 h-bearing; 555 positive cells; 1167 negative cells.",
+        "h-bearing: aṬ, aṆ₂, aM, aL, aŚ, iṆ, jhaL, raL, vaL, śaL, haL, haŚ"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "lean/verification/verify_sanskrit.py",
+        "--tex",
+        "Lean_Formalisation_of_the_Sound_Classes.tex",
+        "--fetch",
+        "../sanskrit-source-cache",
+        "--check-verses"
+      ],
+      "exit_code": 0,
+      "stdout": [
+        "Book: 65 Devanagari/IAST entries; 41 links in both directions; four located Gita readings.",
+        "Public source pins: 6; every printed rule matches the base and every Osmania locator was reproduced.",
+        "Four verse surfaces present on the cited GRETIL pages; see the record for judgements and verse numbers."
+      ],
+      "started_utc": "2026-12-06T18:07:41.372183+00:00",
+      "finished_utc": "2026-12-06T18:07:59.658048+00:00",
+      "scope": "Checked the final manuscript’s 65 Devanāgarī/IAST register entries, 41 bidirectional reading-to-rule links, four recorded verse entries, six pinned source files and the four cited verse surfaces on their live pages.",
+      "standalone_tex_sha256": "6210d3320299b6a48bbb2d1168c6d8f3cfe3c42828e65c6bf156226c8db55e6b",
+      "proof_archive_sha256": "0dba7d965126e33f9eac174c00b15377cacd887b71d01c34e2ba17f900eb1bda",
+      "initial_cache": "empty",
+      "pinned_source_files_checked": 6,
+      "live_verse_surfaces_checked": 4,
+      "stderr": []
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "lean/ops/build_edition.py",
+        "../sanskrit-source-cache/petersen_dissertation.pdf",
+        "--output-dir",
+        "../reconstructed-edition"
+      ],
+      "exit_code": 0,
+      "stdout": [
+        "41 x 42 cells, 560 printed and 555 editorial, 5 differences; wrote Edition.lean"
+      ]
+    }
+  ],
+  "input_sha256": {
+    "Lean_Formalisation_of_the_Sound_Classes.tex": "6210d3320299b6a48bbb2d1168c6d8f3cfe3c42828e65c6bf156226c8db55e6b",
+    "lean/sources/replay_sanskrit.py": "16c9ba0d54c3f8a68b99ef30ca7d93611803349fb9c17206171a9c1e6089d337",
+    "lean/sources/sanskrit_concordance.csv": "d384e96d724113eacf0f6e0e4993a75660f3553de8158e9ff4cb298068826e78",
+    "lean/sources/sanskrit_sources.json": "bb0c6a076f1aa6b59067097de9f6349629a518e593475308be8bd82e8bbc74f3",
+    "lean/verification/verify_sanskrit.py": "277585cee317398afe1317025749c31e52547a2c250dee9178b6ea9c6a3c0558",
+    "lean/verification/sanskrit_evidence.json": "136d382179f83774651bb1e53ef05b48fd5e6d3691dbd2b7c32b585bf4642f60",
+    "lean/ops/build_edition.py": "11aa35d17f3526aeda4ddffb1967c298b178c0cdb596e587eb2e2b35219ff1d9",
+    "lean/sources/printed-labels.tsv": "59ea5dd82ac1f2f9109691b7fb3837a05c6943274c657bd015fc4a98d732075c",
+    "lean/sources/sound-columns.tsv": "21869cc4b2b97a6acd645cf6fc5fc0df1889ecc5b15f8c0562569e6129694cf9",
+    "lean/sources/editorial-intervals.tsv": "34c13253f589057c2562c1481f6aa0f5b552d60c26b486708db3b7466ccb3053"
+  },
+  "regenerated_file_comparison": {
+    "Edition.lean": {
+      "byte_identical": true,
+      "regenerated_sha256": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578",
+      "shipped_sha256": "846d63fab94319bff92adf82ed540b8a83df7ceb8ee802e86e53b8e2bca5f578"
+    },
+    "sources/printed-memberships.json": {
+      "byte_identical": true,
+      "regenerated_sha256": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b",
+      "shipped_sha256": "ca37995748a36ad0f32203725880254461fe1fc19665a0cf19691c5a65cbba2b"
+    },
+    "sources/printed-coordinates.json": {
+      "byte_identical": true,
+      "regenerated_sha256": "2217faa9701f52fc99c96f550cd09b1f7cc03675dfb6d2647798ded4580f3ad1",
+      "shipped_sha256": "2217faa9701f52fc99c96f550cd09b1f7cc03675dfb6d2647798ded4580f3ad1"
+    },
+    "sources/edition-extraction.json": {
+      "byte_identical": true,
+      "regenerated_sha256": "3f59cbfcd15f89f167f422b1396d1d1683db4960c69b2e0bcafd97b1b0b8db26",
+      "shipped_sha256": "3f59cbfcd15f89f167f422b1396d1d1683db4960c69b2e0bcafd97b1b0b8db26"
+    }
+  },
+  "pinned_downloads": [
+    {
+      "file": "kasika.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm",
+      "bytes": 2810997,
+      "sha256": "e78965557a6fad30157832af2533bae6e4219ac6a7b22d00dab834528a9ff353"
+    },
+    {
+      "file": "sutras-gretil.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/paninipu.htm",
+      "bytes": 198041,
+      "sha256": "1f758422c1b885278cbf3c4ccfed07750aaaf8310596945ec60ce94842f32f89"
+    },
+    {
+      "file": "mahabhasya.htm",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/pmbh_1su.htm",
+      "bytes": 1980927,
+      "sha256": "f4c0247e04df55654a763ea38fc31dd8da55a932e06f3fa6d1608a5b76caf217"
+    },
+    {
+      "file": "mulasrotah.json",
+      "url": "https://raw.githubusercontent.com/sanskrit/ashtadhyayi/5c9491ee9f30ebc263ef405e30194688aa532085/data/sutraBasics.json",
+      "bytes": 2070689,
+      "sha256": "70adcbc73070aa8948f04544952f31c60f27386a9075f7119ac4326a25849d44"
+    },
+    {
+      "file": "haag.pdf",
+      "url": "https://www.austriaca.at/0xc1aa5576_0x002452a8.pdf",
+      "bytes": 865151,
+      "sha256": "b7e7d3eea5459000de71306b37cf32c502a16e74a5d3d16a40bde75ba9dbdd85"
+    },
+    {
+      "file": "patel2018.pdf",
+      "url": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Student_Thesis/Preeti_PhD.pdf",
+      "bytes": 6846436,
+      "sha256": "c3dc6b5adbea99860a3a7fad1b963b9074a977315aeb002d47741c8e18d6bc99"
+    },
+    {
+      "file": "petersen_dissertation.pdf",
+      "url": "https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-16535/petersen_dissertation.pdf",
+      "bytes": 2001761,
+      "sha256": "32106c3d075620147854e3b3a184cea98e93bf544ae9a699e985758a4d3f2cbd"
+    }
+  ],
+  "live_verse_pages": [
+    {
+      "verse": "16.6",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c16u.htm"
+    },
+    {
+      "verse": "13.19",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c13u.htm"
+    },
+    {
+      "verse": "15.16",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c15u.htm"
+    },
+    {
+      "verse": "5.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhg4c05u.htm"
+    }
+  ],
+  "verse_check_scope": "The four cited verse surfaces were found after markup removal and whitespace normalization by the public checker. This online check does not pin whole-page bytes or adjudicate grammatical analysis.",
+  "figure_check_scope": "Read cross glyphs from PDF page 73, printed page 65, into 41 × 42 cells. The row labels are separately transcribed inputs; the geometry does not extract their names.",
+  "raw_sources_in_release": false,
+  "result": "PASS",
+  "additional_panel_replay": {
+    "argv": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "lean/verification/doctoral_panel_patel_replay.py",
+      "--online"
+    ],
+    "exit_code": 0,
+    "pypdf": "6.21.4",
+    "script_sha256": "25a0bf22ae20af9915abed19a2c83bded0a275c91c5cb9e7068551c8e6b69fa3",
+    "check": {
+      "au_visible_by_following_vowel": {
+        "a": 6,
+        "i": 1,
+        "u": 1
+      },
+      "pdf_page_1based": 159,
+      "reported_tokens": 63,
+      "scope": "pūrvarūpa prose and Table 7.6, excluding adjacent Table 7.7",
+      "short_a_exception_tokens": 55,
+      "source": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Student_Thesis/Preeti_PhD.pdf",
+      "source_sha256": "c3dc6b5adbea99860a3a7fad1b963b9074a977315aeb002d47741c8e18d6bc99",
+      "surviving_bijections": [
+        [
+          "ay",
+          "av",
+          "āy",
+          "āv"
+        ],
+        [
+          "ay",
+          "āy",
+          "av",
+          "āv"
+        ],
+        [
+          "av",
+          "ay",
+          "āy",
+          "āv"
+        ],
+        [
+          "av",
+          "āy",
+          "ay",
+          "āv"
+        ],
+        [
+          "āy",
+          "ay",
+          "av",
+          "āv"
+        ],
+        [
+          "āy",
+          "av",
+          "ay",
+          "āv"
+        ]
+      ],
+      "table_input_order": [
+        "e",
+        "o",
+        "ai",
+        "au"
+      ],
+      "total_bijections": 24
+    },
+    "test_context": "Same supplied program extracted into a fresh directory and run against a new in-memory download of the cited dissertation."
+  },
+  "manuscript_check_finished_utc": "2026-12-06T18:07:59.658048+00:00"
+}
