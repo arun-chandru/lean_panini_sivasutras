@@ -1,6 +1,6 @@
 # Lean Formalisation of the Sound Classes in Pāṇini’s Śivasūtras
 
-**R. Arun Chandru**, Indian Institute of Science · [arun.chandru@gmail.com](mailto:arun.chandru@gmail.com)
+**R. Arun Chandru**, [arun.chandru@gmail.com](mailto:arun.chandru@gmail.com)
 
 [PDF](r_arun_chandru_Lean_Formalisation_of_the_Sound_Classes_in_Panini_Sivasutras.pdf) · [Proof supplement (ZIP)](supplement/Proof_Artifact.zip) · [Verification companion (ZIP)](supplement/Proof_Artifact_Verification.zip) · [How to reproduce](VERIFICATION.md) · [Citation](CITATION.cff)
 
@@ -8,7 +8,7 @@
 
 The sound *h* occurs twice in Pāṇini’s fourteen Śivasūtras. Could a different ordering preserve the same grammatical designations with a single *h*? We formalise 41 indexed readings over 42 sound types in Lean 4, using a Sanskrit-source reconstruction and a separate transcription of Petersen’s figure. On each matched transcription, a 43-position inventory preserves 37 readings. Lean proves that every optimum loses precisely *jhaL, śaL, raL* and *vaL*, even with unlimited repetitions of other sounds and even when each retained name may choose its own matching start. Under first-occurrence starts, the proof also characterises every possible final line of a completable thirteen-line prefix. A separate five-class interval problem gives exact minimum lengths of 43 with unrestricted *h* and 61 with one *h*. The thesis relates these mathematical results to grammatical examples and identifies which differences between transcriptions affect a derivation.
 
-## Extended lay abstract
+## Extended abstract
 
 Pāṇini names the entire consonant class with two cues. The first tells the reader where to begin in a memorised sequence of sounds. The second tells the reader where to stop. Other pairs of cues pick out smaller groups. This is economical because the same sequence serves many rules. It also creates a puzzle. Why does it teach *h* twice?
 
